@@ -178,3 +178,15 @@ pre code { background: none; padding: 0; }
 .prose .rules-card { margin: 2rem 0; }
 .prose .rules-card h2 { margin-top: 0; }
 .prose .rules-card p { color: var(--text); }
+
+@media print {
+  @page { size: A4; margin: 18mm 16mm; }
+  html { background: #fff; font-size: 10.5pt; }
+  header, footer, .no-print { display: none !important; }
+  .prose { max-width: none; }
+  .prose table { display: table; width: 100%; overflow: visible; font-size: 9pt; }
+  .prose tr, .prose .rules-card { break-inside: avoid; }
+  .prose .rules-card { background: none; }
+  h2, h3 { break-after: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
