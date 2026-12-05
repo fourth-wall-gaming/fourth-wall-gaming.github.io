@@ -179,6 +179,9 @@ pre code { background: none; padding: 0; }
 .prose .rules-card h2 { margin-top: 0; }
 .prose .rules-card p { color: var(--text); }
 
+.prose .epigraph { margin: 1.5rem 0 2rem; padding: 0 0 0 1rem; border-left: 3px solid var(--ruby); font-style: italic; font-size: 1.1rem; }
+.prose .epigraph p { margin: 0 0 0.3rem; }
+.prose .epigraph cite { font-style: normal; font-size: 0.9rem; font-variant: small-caps; letter-spacing: 0.04em; color: var(--text-dim); }
 .print-cover { display: none; }
 
 @media print {
@@ -205,7 +208,7 @@ pre code { background: none; padding: 0; }
   .prose p { text-align: justify; hyphens: auto; }
 
   /* The cover replaces the on-screen title block. */
-  .prose > h1, .prose > .subtitle { display: none; }
+  .prose > h1, .prose > .subtitle, .prose > .epigraph { display: none; }
   .print-cover {
     page: cover;
     display: flex; flex-direction: column; justify-content: space-between;
