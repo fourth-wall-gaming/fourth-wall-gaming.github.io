@@ -1,9 +1,35 @@
 ---
 import Base from './Base.astro';
 const { frontmatter } = Astro.props;
+const cover = frontmatter.cover;
 ---
 <Base title={`${frontmatter.title} · Fourth Wall Gaming`} description={frontmatter.description}>
   <article class="prose">
+    {cover && (
+      <section class="print-cover" aria-hidden="true">
+        <p class="cover-imprint">Fourth Wall Gaming</p>
+        <div class="cover-centre">
+          <svg class="cover-mark" viewBox="0 0 100 100" role="presentation">
+            <circle cx="50" cy="50" r="44" />
+            <circle cx="50" cy="50" r="30" />
+            <circle cx="50" cy="50" r="2.2" class="dot" />
+            <path d="M50 0v22M50 78v22M0 50h22M78 50h22" />
+          </svg>
+          <h2 class="cover-title">{frontmatter.title}</h2>
+          {frontmatter.subtitle && <p class="cover-subtitle" set:html={frontmatter.subtitle} />}
+          {frontmatter.epigraph && (
+            <blockquote class="cover-epigraph">
+              <p>{frontmatter.epigraph}</p>
+              {frontmatter.epigraphSource && <cite set:html={frontmatter.epigraphSource} />}
+            </blockquote>
+          )}
+        </div>
+        <div class="cover-foot">
+          {cover.contents && <p class="cover-contents">{cover.contents}</p>}
+          {cover.line && <p set:html={cover.line} />}
+        </div>
+      </section>
+    )}
     <h1>{frontmatter.title}</h1>
     <slot />
   </article>

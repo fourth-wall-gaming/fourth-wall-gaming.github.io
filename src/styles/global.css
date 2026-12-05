@@ -179,14 +179,78 @@ pre code { background: none; padding: 0; }
 .prose .rules-card h2 { margin-top: 0; }
 .prose .rules-card p { color: var(--text); }
 
+.prose .epigraph { margin: 1.5rem 0 2rem; padding: 0 0 0 1rem; border-left: 3px solid var(--ruby); font-style: italic; font-size: 1.1rem; }
+.prose .epigraph p { margin: 0 0 0.3rem; }
+.prose .epigraph cite { font-style: normal; font-size: 0.9rem; font-variant: small-caps; letter-spacing: 0.04em; color: var(--text-dim); }
+.print-cover { display: none; }
+
 @media print {
-  @page { size: A4; margin: 18mm 16mm; }
-  html { background: #fff; font-size: 10.5pt; }
+  @page {
+    size: A4;
+    margin: 20mm 18mm 18mm;
+    @top-left { content: "One Angry Shot"; font: italic 8pt Georgia, serif; color: #6f5a36; }
+    @top-right { content: "Fourth Wall Gaming"; font: 8pt Georgia, serif; font-variant: small-caps; letter-spacing: 0.08em; color: #6f5a36; }
+    @bottom-center { content: counter(page); font: 8.5pt Georgia, serif; color: #6f5a36; }
+  }
+  @page cover {
+    margin: 0;
+    @top-left { content: none; }
+    @top-right { content: none; }
+    @bottom-center { content: none; }
+  }
+
+  html { background: #fff; font-size: 10pt; line-height: 1.5; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   header, footer, .no-print { display: none !important; }
-  .prose { max-width: none; }
-  .prose table { display: table; width: 100%; overflow: visible; font-size: 9pt; }
-  .prose tr, .prose .rules-card { break-inside: avoid; }
-  .prose .rules-card { background: none; }
-  h2, h3 { break-after: avoid; }
+  main, .container, .prose { max-width: none; padding: 0; margin: 0; }
   a { color: inherit; text-decoration: none; }
+  p, li { orphans: 3; widows: 3; }
+  .prose p { text-align: justify; hyphens: auto; }
+
+  /* The cover replaces the on-screen title block. */
+  .prose > h1, .prose > .subtitle, .prose > .epigraph { display: none; }
+  .print-cover {
+    page: cover;
+    display: flex; flex-direction: column; justify-content: space-between;
+    box-sizing: border-box; width: 210mm; height: 297mm; padding: 24mm 22mm 22mm;
+    background:
+      radial-gradient(ellipse at 20% 15%, rgba(122, 94, 47, 0.16), transparent 55%),
+      radial-gradient(ellipse at 80% 85%, rgba(94, 70, 32, 0.20), transparent 60%),
+      var(--bg);
+    outline: 1.5pt solid var(--rule-strong); outline-offset: -12mm;
+    break-after: page; text-align: center;
+  }
+  .prose .print-cover p { text-align: center; }
+  .cover-imprint { margin: 0; font-variant: small-caps; letter-spacing: 0.3em; font-size: 11pt; color: var(--text-dim); }
+  .cover-mark { width: 46mm; height: 46mm; margin: 0 auto 10mm; display: block; }
+  .cover-mark circle, .cover-mark path { fill: none; stroke: var(--ruby); stroke-width: 1.1; }
+  .cover-mark .dot { fill: var(--ruby); stroke: none; }
+  .prose h2.cover-title {
+    font-size: 46pt; margin: 0; padding: 0 0 4mm; color: var(--text);
+    border-bottom: 1.5pt solid var(--ruby); display: inline-block; letter-spacing: 0.02em;
+  }
+  .cover-subtitle { font-style: italic; font-size: 15pt; margin: 5mm 0 0; color: var(--text-dim); }
+  .cover-epigraph { margin: 14mm auto 0; max-width: 120mm; border: none; padding: 0; font-style: italic; font-size: 12pt; }
+  .cover-epigraph p { margin: 0 0 2mm; }
+  .cover-epigraph cite { font-style: normal; font-size: 9.5pt; font-variant: small-caps; letter-spacing: 0.06em; color: var(--text-dim); }
+  .cover-foot p { margin: 1.5mm 0; font-size: 9.5pt; color: var(--text-dim); }
+  .prose .cover-foot .cover-contents { font-variant: small-caps; letter-spacing: 0.12em; font-size: 10.5pt; color: var(--text); }
+
+  /* Interior */
+  .prose h1 { font-size: 22pt; margin: 0 0 6mm; }
+  .prose h2 { font-size: 14pt; margin-top: 7mm; color: var(--ruby); border-bottom: 0.75pt solid var(--rule); }
+  .prose h3 { font-size: 11.5pt; margin-top: 5mm; }
+  h2, h3 { break-after: avoid; }
+  .prose hr { display: none; }
+  .prose hr + h1 { break-before: page; }
+  .prose .rules-card {
+    break-before: page; break-inside: avoid; margin: 0 0 6mm; padding: 6mm 7mm;
+    background: var(--bg-raised); border: 1pt solid var(--rule-strong);
+    box-shadow: inset 0 0 0 2.5pt var(--bg-raised), inset 0 0 0 3.25pt var(--rule);
+  }
+  .prose .rules-card h2 { margin-top: 0; text-align: center; border-bottom: none; }
+  .prose table { display: table; width: 100%; overflow: visible; font-size: 8.5pt; margin: 3mm 0 5mm; }
+  .prose th { border-bottom: 1pt solid var(--ruby); }
+  .prose tr { break-inside: avoid; }
+  .prose thead { display: table-header-group; }
 }
