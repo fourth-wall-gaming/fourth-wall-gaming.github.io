@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Lethal Force -- the calculator behind every percentage in the supplement.
+"""One Angry Shot -- the calculator behind every percentage in the supplement.
 
 Exact wound probabilities for a single hit in Mythras Imperative, under the
-Rules As Written and under the Lethal Force rules.
+Rules As Written and under the One Angry Shot rules.
 
     python3 lethality.py 1d8+2 2d4+4 "1d8+2+1d4"
     python3 lethality.py --mode missile --hp 6,8,7,5,6 --ap 6 "1d8+2+1d4"
