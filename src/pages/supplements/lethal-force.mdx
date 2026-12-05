@@ -24,11 +24,13 @@ The first part below is the whole rule set — print it and play. The appendix e
 
 **2 · Brain Shot.** A Serious Wound to the head from a firearm is automatically a **Major Wound**. No Endurance roll.
 
-**3 · Bullets Impale on a Critical.** Firearms may choose the Impale special effect only on a Critical Success, as the core rules already require for Bleed and Choose Location.
+**3 · Bullets Impale on a Critical.** Firearms may choose the Impale special effect only on a Critical Success, as the core rules already require for Bleed.
 
 **4 · Armour Against Guns.** Against muskets and rifles, ancient and medieval armour counts at **half** its Armour Points (round down). Soft ballistic vests (Type I–II) count as **2 AP** against rifle rounds. Rifle plates (Type III–IV) keep their full value.
 
 **5 · Gut Wound** *(optional, for settings without modern surgery).* A character with a Serious Wound to the abdomen from a missile or thrust who receives no surgery must, after 1d3 days, pass a Hard Endurance roll or die of infection.
+
+*Why each rule is there: see A9.*
 
 </div>
 
@@ -80,7 +82,7 @@ Keep the core weapon table. The evidence (Appendix A7) says one cut rarely kille
 
 # Appendix: Where the Numbers Come From
 
-Everything above was derived from published trauma data. This appendix shows the evidence, the model used to turn it into dice, and the points where the evidence is weak. Sources are listed in full in A13.
+Everything above was derived from published trauma data. This appendix shows the evidence, the model used to turn it into dice, and the points where the evidence is weak. Sources are listed in full in A14.
 
 ## A1 · Three ways to measure "lethal"
 
@@ -166,7 +168,62 @@ Modern stab wounds kill about 2–8% of victims, and stab wounds through the med
 - **Bleeding causes about 91% of potentially survivable combat deaths**, and the source of fatal bleeding is the trunk in 67% of cases, junctional areas (groin, armpit, base of neck) in 19%, and limbs in 13.5%.
 - **Overall case fatality in war fell steadily with medicine**: about 19–28% in WWII, 19–22% in Korea, 15.8% in Vietnam, and about 10% in Iraq and Afghanistan. Your setting's medicine, not its weapons, sets most of this number.
 
-## A9 · How the dice were fitted
+## A9 · Why each rule is there
+
+The rules are short, but each one is doing a specific job. This section sets out what that job is, what the core rules do instead, and what evidence the rule answers to.
+
+### The problem the rules solve
+
+In *Mythras*, an average human's head and each leg have the same Hit Points (5). Damage dice cannot tell them apart: any dice that make a head hit as deadly as it really is (60–90%) would take off legs at the same rate, and a gunshot wound to a leg is fatal about 1% of the time. The evidence in A2 and A3 says that **where** a bullet lands matters far more than **how hard** it hits. So realism needs a rule that changes the outcome by location, not just bigger dice.
+
+### What "a kill" means here
+
+The core rules already treat a Major Wound to the head or torso as a death clock: fail an Endurance roll and die at once, or die within a few rounds without treatment. These rules therefore define a kill as **a Major Wound to the head, chest or abdomen**: a wound that is fatal unless someone acts fast. That is close to what the military figures count as killed in action, and it is what every percentage in this supplement measures.
+
+### Rule 1 · Penetrating Wound
+
+**What it does.** A Serious Wound to the chest, abdomen or head from a firearm, arrow or bolt triggers the usual opposed Endurance roll against the attack roll. If the victim loses, the wound becomes Major. In the core rules, the same roll only decides whether the victim falls unconscious.
+
+**Why.** Penetrating torso wounds tend to go one of two ways. Either the missile crosses the heart, a great vessel, the liver or the lung's central vessels, or it misses them, and the wound is survivable. Bill's 1862 arrow cases show this sharply: four of six arrows that penetrated a lung killed, while none of the nine other chest wounds did. In the rule, a Serious Wound stands for "it got in", and the opposed roll decides "did it hit something vital?" With the victim losing about half the time, torso lethality becomes roughly *P(Serious) × ½ + P(Major outright)*. That reaches 30–60% across the firearms, matching Korea's per-hit thorax and abdomen rates (33–35% as recorded, about 50% once missing records are corrected for; see A3).
+
+**Why opposed against the attack roll.** A better shot places the round better. A professional, the Jackal rather than a panicked amateur, should kill more often with the same weapon, and the opposed roll gives that without a separate rule.
+
+**Why limbs are left out.** Limb hits kill around 1–2% of the time in every dataset in A2 and A3, nearly always by bleeding that a tourniquet stops. The core rules already handle that.
+
+**Why it replaces the unconsciousness roll.** One roll is quicker at the table than two. A victim who loses has a Major Wound and is out of the fight anyway.
+
+### Rule 2 · Brain Shot
+
+**What it does.** A Serious Wound to the head from a firearm is automatically Major.
+
+**Why.** Penetrating gunshot wounds to the head kill 78–90% of victims (Bellamy; civilian neurosurgical series). Korea's lower 60% per head hit includes glancing wounds and grazes. In this rule a Serious Wound stands for penetration and anything less for a graze, so head lethality is simply the chance of 5 or more damage: 75% for a service pistol and 100% for rifles. That matches the evidence without needing a roll.
+
+**How it works with the core rules.** The core rules already let a shooter choose the hit location, without a Critical, at Close range against a target who is stationary or unaware. Combined with this rule, an assassin's prepared shot is usually decisive, which is exactly what the genre needs. The defence against it is the same as in real life: do not be stationary, unaware and in range.
+
+### Rule 3 · Bullets Impale on a Critical
+
+**What it does.** Firearms may take Impale only on a Critical Success.
+
+**Why.** A bullet cannot normally be parried, so a firearm hit nearly always earns its shooter a special effect. If Impale ("roll damage twice and keep the better") were allowed, it would apply to almost every hit. That would quietly shift every damage distribution upwards, adding 10–15 points of lethality, and double-count on top of dice fitted for a single roll. Impale's other effect, a weapon lodged in the wound, does not apply to bullets anyway: the core rules note they are too small for it. The core rules already restrict Bleed for firearms to Criticals, because bullets leave narrow wound tracks. Rule 3 applies the same reasoning to Impale. A Critical Impale stands for the rare round that finds something vital.
+
+### Rule 4 · Armour Against Guns
+
+**Why.** Damage dice that fit unarmoured lethality make muskets bounce off plate and let soft vests stop rifle rounds, and both are wrong. A musket ball at close range carries several times the energy a war bow delivers, and soft vests are rated only against handgun rounds (A5, A6). Halving medieval armour against muskets and rifles, and capping soft vests at 2 AP against rifles, corrects both without new damage dice. This is a design judgment rather than a fitted result.
+
+### Rule 5 · Gut Wound (optional)
+
+**Why.** Before modern surgery, abdominal wounds killed mostly in the days after the fight, from peritonitis: 87% in the Civil War and about 90% for Bill's arrow cases. The core rules have no slow killer of that kind, so this rule adds one for pre-modern settings.
+
+### Open design questions
+
+These are known soft spots, and playtest reports on them are welcome.
+
+1. **Endurance as the "vital hit" roll is a game proxy, not anatomy.** Fitness does not move a bullet away from the aorta, though it does help a victim survive what follows. A flat percentage per location would be more honest but plays worse. Using an existing roll keeps the rule short and gives the victim's player something to roll.
+2. **The tables assume the victim loses half the time.** At the table, skill gaps move this. A 90% marksman against an average Endurance kills more often than the tables show, which is arguably right.
+3. **Winning the Rule 1 roll leaves the victim fully active.** Real gunshot victims often drop from shock, pain or fear even when the wound is not fatal. A gamesmaster who wants this can rule that winning still costs a level of Fatigue, or the victim's next turn.
+4. **What shooters spend ordinary special effects on.** With Impale, Bleed and (usually) Choose Location reserved for Criticals, a normal hit leaves the shooter with effects such as Stun Location. Whether that feels satisfying at the table has not yet been playtested.
+
+## A10 · How the dice were fitted
 
 **The target.** For each weapon, the chance that one hit to the chest or abdomen produces a Major Wound should match the evidence. The targets used:
 
@@ -182,11 +239,11 @@ Modern stab wounds kill about 2–8% of victims, and stab wounds through the med
 | War bow | ~35% | Heavier draw than Bill's plains bows |
 | Heavy crossbow | ~38% | Estimate; no lethality data found |
 
-**The model.** For an average human (CON+SIZ 21–25: head 5, chest 7, abdomen 6, each arm 4, each leg 5 HP), compute the exact probability distribution of damage for every candidate dice expression from 1d4 to 4d12+12, and the resulting probability of Serious and Major Wounds at each location. The victim is assumed to lose the opposed Endurance roll half the time. The calculator is linked in A11.
+**The model.** For an average human (CON+SIZ 21–25: head 5, chest 7, abdomen 6, each arm 4, each leg 5 HP), compute the exact probability distribution of damage for every candidate dice expression from 1d4 to 4d12+12, and the resulting probability of Serious and Major Wounds at each location. The victim is assumed to lose the opposed Endurance roll half the time. The calculator is linked in A12.
 
 **Why damage dice alone fail.** In *Mythras*, the head and each leg have the same Hit Points. Any dice large enough to make torso hits realistically deadly also make head and leg hits equally deadly — which gives a pistol a 60–90% chance of shattering or severing a leg. Real limb wounds are almost never fatal. No choice of dice escapes this, because the problem is structural.
 
-**The fix.** Rule 1 makes torso lethality depend on two things: a Serious Wound (how hard the hit was) and the Endurance roll (whether it struck something vital). That lets the dice stay small enough for limbs to behave, while torsos reach realistic lethality. Rule 2 restores the head's lethality, since head and leg share Hit Points but not consequences. Rule 3 exists because a firearm hit almost always earns a special effect (the target cannot parry a bullet), and Impale's "roll twice, keep the better" would add 10–15 points of lethality to every shot.
+**The fix.** Rules 1–3 decouple torso and head lethality from limb outcomes, so the dice can stay small enough for limbs to behave. A9 explains each rule in full.
 
 **Results against targets** (unarmoured average human; the second figure in each pair is for a fit soldier, CON+SIZ 26–30):
 
@@ -213,7 +270,7 @@ Modern stab wounds kill about 2–8% of victims, and stab wounds through the med
 
 Pistols against a Type II vest (7 AP) and rifles against rifle plates (8–10 AP) come out at or near zero, as they should. The rows that come out wrong are rifles against soft vests and muskets against plate, which is what Rule 4 corrects.
 
-## A10 · How this compares with other tables
+## A11 · How this compares with other tables
 
 The measure here is the chance that **one hit in a random location** kills an average human. The real-world benchmark is Korea: 13.5% per bullet hit as recorded, about 20% corrected.
 
@@ -228,7 +285,7 @@ The measure here is the chance that **one hit in a random location** kills an av
 
 *Call of Cthulhu* has no hit locations, so a rifle is equally deadly wherever it hits. Its 84% for a close-range shotgun is right for torso hits but too high for a random one; its pistols are too weak. The Design Mechanism's own firearms supplement for *Mythras* takes a different approach: as its designers describe it, guns there are meant to wound rather than to kill outright, which suits cinematic action. One Angry Shot is the alternative for games where guns should be feared.
 
-## A11 · The calculator
+## A12 · The calculator
 
 Every percentage in this supplement was produced by a short Python script that computes exact probabilities — no simulation. [Download lethality.py](https://fourth-wall-gaming.github.io/supplements/lethal-force/lethality.py) and try your own weapons:
 
@@ -238,15 +295,15 @@ python3 lethality.py --mode missile --ap 6 "1d8+2+1d4"
 python3 lethality.py --mode raw --hp 6,8,7,5,6 2d6
 ```
 
-## A12 · Where the evidence is weak
+## A13 · Where the evidence is weak
 
 - No primary lethality data was found for crossbows, slings or sword cuts; those rows are estimates.
 - Rule 4 is a design judgment, not a fitted result.
 - Bill's arrow series is small (21 abdominal and 15 chest cases).
-- The 50% Endurance assumption is a simplification; a tough victim against a poor shot does better, and the rules handle that naturally.
+- The 50% Endurance assumption is a simplification; a tough victim against a poor shot does better, and the rules handle that naturally. A9 lists the other open design questions.
 - Most civilian figures come from US trauma centres with modern surgery. One Angry Shot's "kill" means a Major Wound — death *without prompt treatment* — so it describes what a wound does, not what a hospital can undo.
 
-## A13 · Sources
+## A14 · Sources
 
 **Wound mechanics and the Korean War data**
 - US Army Surgeon General, *Battle Casualties in Korea*, Ch. 3: [Lethality of Weapons and Location of Wounds](https://thekwe.org/topics/casualties/surgeon_general/p_ch3.htm)
