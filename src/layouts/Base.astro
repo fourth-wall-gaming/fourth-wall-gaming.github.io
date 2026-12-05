@@ -5,6 +5,7 @@ const nav = [
   { href: '/#campaigns', label: 'Campaigns' },
   { href: '/play/', label: 'Play' },
   { href: '/prez/world-model-with-a-voice/', label: 'The Talk' },
+  { href: '/supplements/', label: 'Supplements' },
   { href: '/craft/', label: 'Craft' },
   { href: '/tech/', label: 'Tech' },
   { href: '/gallery/', label: 'Gallery' },
@@ -80,7 +81,8 @@ const current = Astro.url.pathname;
         color: var(--text);
         text-decoration: none;
       }
-      nav { display: flex; gap: 1.1rem; }
+      nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; }
+      nav a { white-space: nowrap; }
       nav a {
         color: var(--text-dim);
         text-decoration: none;
