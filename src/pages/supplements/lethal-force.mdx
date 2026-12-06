@@ -23,7 +23,7 @@ In *Se7en*, nobody fires more than a handful of shots, and every one of them mat
 
 The default *Mythras Imperative* numbers do not support that kind of game. Under the rules as written, a pistol (1d6) cannot kill an average person with one hit anywhere on the body, and a rifle (2d6) kills with about one hit in fifty. Firefights become exchanges of attrition. Real gunfights are not like that.
 
-**One Angry Shot** replaces the wound model for firearms and missiles with one calibrated against a century of military and civilian trauma data. It is five short rules, one optional rule and a weapon table. Everything else in your game stays the same.
+**One Angry Shot** replaces the wound model for firearms and missiles with one calibrated against a century of military and civilian trauma data. It is five short rules, one optional rule and a weapon table. Hit Points, hit locations and everything else in your game stay the same.
 
 The first part below is the whole rule set — print it and play. The appendix explains, at length, where each number came from: the studies, the figures, the model used to fit the dice, and the places where the evidence runs thin.
 
@@ -31,77 +31,111 @@ The first part below is the whole rule set — print it and play. The appendix e
 
 ## The Rules
 
-**1 · Penetrating Wound.** When a firearm, arrow or crossbow bolt inflicts a Serious Wound to the chest, abdomen or head, the victim makes the usual opposed Endurance roll against the attack roll. If they lose, the wound becomes a **Major Wound**. (This replaces the roll against unconsciousness. Optionally, apply this rule to thrusts with impaling melee weapons too.)
+**1 · Brain Shot.** A Serious Wound to the head from a firearm is a **Major Wound**. A firearm hit to the head that does less still calls for the core roll against unconsciousness, as for a Serious Wound. (Shotgun pellets beyond 12 m are exempt.)
 
-**2 · Brain Shot.** A Serious Wound to the head from a firearm is automatically a **Major Wound**. No Endurance roll.
+**2 · Penetrating Wound.** When a firearm, arrow or crossbow bolt inflicts a Serious Wound to the chest or abdomen, the victim makes the usual opposed Endurance roll against the attack roll, at the weapon's **Endurance grade** (Firearms table; arrows and bolts Standard), one grade harder for the chest. If they lose, the wound becomes a **Major Wound**. A Major Wound to the abdomen from a firearm is **delayed**: the victim can act for 1d6 Combat Rounds, then collapses. (This replaces the roll against unconsciousness. Optionally, apply this rule to thrusts with impaling melee weapons too.)
 
-**3 · Bullets Impale on a Critical.** Firearms may choose the Impale special effect only on a Critical Success, as the core rules already require for Bleed.
+**3 · Limb Wounds.** A firearm never severs a limb. A Serious Wound to an arm or leg has its core effect (no attacks for 1d3 turns) but calls for no Endurance roll. At twice the limb's Hit Points, the core Major Wound threshold, the limb is **shattered**: useless, but not on a death clock.
 
-**4 · Armour Against Guns.** Against muskets and rifles, ancient and medieval armour counts at **half** its Armour Points (round down). Soft ballistic vests (Type I–II) count as **2 AP** against rifle rounds. Rifle plates (Type III–IV) keep their full value. Shields follow the same pattern (see *Cover and shields*, below).
+**4 · Bullets.** Firearms may choose Impale only on a Critical Success, and Bleed only on a Critical Success that shatters a limb; the victim resists Bleed at the weapon's Endurance grade.
 
-**5 · Limb Wounds.** When a firearm inflicts a Serious or Major Wound to an arm or leg, roll d100 against the weapon's **Limb** values instead of the usual Endurance roll. At or under the first number, the wound is a **Major Wound**: bone shattered or a major artery torn. At or under the second, the limb is **useless**, as for a Serious Wound. Otherwise the bullet missed bone, nerve and artery: the Hit Points are still lost, but the limb works.
+**5 · Armour Against Guns.** Against muskets and rifles, ancient and medieval armour counts at **half** its Armour Points (round down). Modern armour: a soft vest (Type I–II, torso) is **7 AP** against handguns and shotgun pellets and **2 AP** against rifles; a ballistic helmet is **5 AP**; a rifle plate (Type III–IV, chest only) is **14 AP**. Shields: see *Cover and shields*.
 
 **6 · Gut Wound** *(optional, for settings without modern surgery).* A character with a Serious Wound to the abdomen from a missile or thrust who receives no surgery must, after 1d3 days, pass a Hard Endurance roll or die of infection.
 
-*Why each rule is there: see A9.*
+*Why each rule is there: see A10.*
 
 </div>
 
 ### Firearms
 
-Use your existing range, rate-of-fire and ammunition values; this table changes damage only. Firearms never add the Damage Modifier.
+Use your existing range, rate-of-fire and ammunition values; this table changes damage only, and gives each weapon's Endurance grade for Rule 2. Firearms never add the Damage Modifier.
 
-| Weapon | Damage | Limb | Head kill | Torso kill | Limb lost / Major | Notes |
-|---|---|---|---|---|---|---|
-| Small-calibre pistol (.22, .25, .32) | **1d8−1** | **05/27** | 38% | 9% | 12% / 2% | Concealable; the assassin's pocket gun |
-| Service pistol (9mm, .38, .380) | **1d8+2** | **06/31** | 75% | 28% | 25% / 5% | |
-| Heavy pistol (.45, .40, .357, .44) | **1d10+3** | **09/40** | 90% | 43% | 38% / 9% | |
-| Intermediate rifle (5.56mm, 7.62×39) | **2d4+4** | **12/65** | 100% | 50% | 65% / 12% | Assault rifles and carbines |
-| Full-power rifle (7.62 NATO, .30-06, .303) | **1d12+4** | **17/75** | 100% | 60% | 75% / 17% | Battle and sniper rifles |
-| Musket or Minié rifle (.58–.75 ball) | **1d12+4** | **17/75** | 100% | 60% | 75% / 17% | Shatters bone; see Rule 4 |
-| Shotgun, 5 m or less | **3d10** | **25/70** | 100% | 88% | 70% / 25% | The charge strikes as one mass |
-| Shotgun, 5–12 m | **1d8+1** | **07/36** | 62% | 22% | 25% / 5% | |
-| Shotgun, beyond 12 m | **1d6** | **—/07** | 33% | 4% | 3% / 0% | Painful, rarely fatal |
+| Weapon | Damage | Endurance grade | Notes |
+|---|---|---|---|
+| Small-calibre pistol (.22, .25, .32) | **1d10−2** | Easy | Concealable; the assassin's pocket gun |
+| Service pistol (9mm, .38, .380) | **1d12−1** | Easy | |
+| Heavy pistol (.45, .40, .357, .44) | **1d12** | Easy | |
+| Intermediate rifle (5.56mm, 7.62×39) | **2d12−2** | Easy | Assault rifles and carbines |
+| Full-power rifle (7.62 NATO, .30-06, .303) | **2d12** | Easy | Battle and sniper rifles |
+| Heavy rifle (.50, 12.7mm) | **3d10+2** | Hard | Anti-materiel |
+| Musket or Minié rifle (.58–.75 ball) | **2d12−1** | Very Easy | Shatters bone; see Rule 5 |
+| Shotgun, 5 m or less | **2d12** | Hard | The charge strikes as one mass |
+| Shotgun, 5–12 m | **1d12−1** | Very Easy | |
+| Shotgun, beyond 12 m | **1d6** | Very Easy | No Brain Shot (Rule 1) |
 
 ### Bows and crossbows
 
-| Weapon | Damage | Head kill | Torso kill | Notes |
-|---|---|---|---|---|
-| Hunting or light bow | **1d8+1** + DM | 31% | 22% | |
-| War bow or longbow | **1d8+2** + DM | 44% | 28% | Needs STR 13+. With a +1d4 DM: 70% / 48% |
-| Light crossbow | **1d8+2** | 44% | 28% | No Damage Modifier |
-| Heavy crossbow | **2d4+3** | 59% | 44% | No Damage Modifier |
-| Sling, javelin | as core rules | | | No data to justify a change |
+| Weapon | Damage | Notes |
+|---|---|---|
+| Hunting or light bow | **1d8+1** + DM | |
+| War bow or longbow | **1d8+2** + DM | Needs STR 13+ |
+| Light crossbow | **1d8+2** | No Damage Modifier |
+| Heavy crossbow | **2d4+3** | No Damage Modifier |
+| Sling, javelin | as core rules | No data to justify a change |
+
+Arrows and bolts use Rule 2 at Standard.
+
+### What one hit does
+
+The rules above produce the outcomes below. **Nothing is rolled against these numbers.** They are the odds that one hit to a location ends a certain way, given for reference, so that players and gamesmasters know what they are facing. Each is the chance out of 100 hits.
+
+| Weapon | Head: killed | Chest: killed | Abdomen: killed | Arm: shattered | Leg: shattered |
+|---|---|---|---|---|---|
+| Small-calibre pistol | 40 | 16 | 18 | 10 | 0 |
+| Service pistol | 58 | 34 | 31 | 33 | 17 |
+| Heavy pistol | 67 | 41 | 39 | 42 | 25 |
+| Intermediate rifle | 90 | 72 | 70 | 75 | 62 |
+| Full-power rifle | 96 | 82 | 81 | 85 | 75 |
+| Heavy rifle (.50) | 100 | 99 | 99 | 99 | 96 |
+| Musket or Minié rifle | 93 | 67 | 68 | 81 | 69 |
+| Shotgun, 5 m or less | 96 | 87 | 91 | 85 | 75 |
+| Shotgun, 5–12 m | 58 | 26 | 20 | 33 | 17 |
+| Shotgun, beyond 12 m | 0 | 0 | 7 | 0 | 0 |
+| Hunting or light bow* | 32 | 22 | 22 | — | — |
+| War bow or longbow* | 40 | 32 | 32 | — | — |
+| Light crossbow* | 40 | 32 | 32 | — | — |
+| Heavy crossbow* | 60 | 52 | 52 | — | — |
+
+"Killed" means a Major Wound: death without prompt treatment. The figures are for an ordinary adult (CON+SIZ 21–25: head 5, chest 7, abdomen 6, arm 4, leg 5 Hit Points; Endurance 45) hit by a 60% shooter. *Bows and crossbows: a soldier (CON+SIZ 26–30, Endurance 65), the kind of victim in the arrow evidence, hit by a 60% archer; chest and abdomen are averaged as "torso". A war bow with a +1d4 Damage Modifier kills with 65 head hits and 55 torso hits in 100.
+
+**How each figure arises**, using the service pistol (1d12−1: damage 0 to 11, each 1 time in 12):
+
+- **Head (Rule 1).** Any Serious Wound to the head is Major, so the figure is the chance that damage reaches the head's 5 Hit Points: 7 times in 12, or **58**.
+- **Chest and abdomen (Rule 2).** The chance of a Major Wound by damage (twice the Hit Points), plus the chance of a Serious Wound times the chance the victim loses the Endurance roll. Chest: a Serious Wound (7+ damage) 5 times in 12; the chest roll is one grade harder than the weapon's, so Standard, and an ordinary adult loses it to a successful attack 82 times in 100; 5/12 × 0.82 = **34**. Abdomen: a Serious Wound (6+) 6 times in 12; Easy, lost 61 times in 100; 6/12 × 0.61 = **31**.
+- **Arm and leg (Rule 3).** The chance that damage reaches twice the limb's Hit Points: 8+ for the arm, 4 times in 12, or **33**; 10+ for the leg, 2 times in 12, or **17**. No roll is involved, so the victim's Endurance does not matter. A shattered limb kills only through Bleed (Rule 4): for this pistol, 2 arm hits in 100.
+
+**Other victims and shooters.** More Hit Points lower the chance of reaching each threshold; higher Endurance lowers the chance of losing the roll; a better shooter raises it slightly. A trained soldier (CON+SIZ 26–30, Endurance 65) is killed by 21 service-pistol chest hits in 100 rather than 34. Appendix A11 gives the figures for other characters, and the calculator (A14) computes any case.
 
 ### Cover and shields
 
-**Roll hit location normally.** If the location rolled is behind cover or a shield, the shot strikes that instead, and the cover's protection applies, as in the core rules. To hit what is exposed, the shooter must use **Choose Location**: on a Critical Success, or without one at Close range against a target who is stationary or unaware. A head showing over a wall is therefore hard to hit, but a shot that does find it falls under Rule 2.
+**Roll hit location normally.** If the location rolled is behind cover or a shield, the shot strikes that instead, and the cover's protection applies, as in the core rules. To hit what is exposed, the shooter must use **Choose Location**: on a Critical Success, or without one at Close range against a target who is stationary or unaware. A head showing over a wall is therefore hard to hit, but a shot that does find it falls under Rule 1.
 
 **What stops a bullet.** Use these bands as guidance when deciding what cover is worth:
 
-| Cover | Pistols | Rifles and muskets |
-|---|---|---|
-| Interior walls, wooden doors, car doors, hedges | Hides the target; stops nothing | Hides the target; stops nothing |
-| Single brick wall, thick tree trunk, furniture stacked deep | Stops | Passes through |
-| Engine block, sandbags, concrete, earth bank | Stops | Stops |
+| Cover | Pistols | Rifles and muskets | Heavy rifles (.50) |
+|---|---|---|---|
+| Interior walls, wooden doors, car doors, hedges | Hides the target; stops nothing | Hides the target; stops nothing | Stops nothing |
+| Single brick wall, thick tree trunk, furniture stacked deep | Stops | Passes through | Passes through |
+| Engine block, sandbags, concrete, earth bank | Stops | Stops | Often passes through |
 
-**Shields.** Against arrows and bolts, shields parry as in the core rules. Against firearms, they cannot parry and act only as portable cover by Passive Blocking. Give them Armour Points: wood or hide 4 AP, halved against muskets and rifles under Rule 4. A ballistic shield rated for handguns counts 8 AP, but only 2 AP against rifles, like a soft vest. A rifle-rated shield keeps its full value.
+**Shields.** Against arrows and bolts, shields parry as in the core rules. Against firearms, they cannot parry and act only as portable cover by Passive Blocking. Give them Armour Points: wood or hide 4 AP, halved against muskets and rifles under Rule 5. A ballistic shield rated for handguns counts 8 AP, but only 2 AP against rifles, like a soft vest. A rifle-rated shield is 14 AP, like a rifle plate.
 
 ### Melee
 
-Keep the core weapon table. The evidence (Appendix A7) says one cut rarely killed outright, and the rules as written already reproduce that. If you extend Rule 1 to thrusts, a two-handed spear kills with 39% of torso hits and a dagger with 12% (both with a +1d2 Damage Modifier). Cutting weapons kill mainly through the Bleed special effect, which is also what the data says.
-
-*"Head kill" and "torso kill" are the chance that one hit to that location produces a Major Wound — death without prompt treatment — against an unarmoured average human (CON+SIZ 21–25). "Limb lost / Major" is the chance that one hit to an arm or leg leaves it useless (Major Wounds included), and the chance that it is a Major Wound. "Limb" gives the d100 values for Rule 5. For a fit soldier (26–30), subtract about 5–10 points from the kill figures and 2–5 from the limb figures.*
+Keep the core weapon table. The evidence (Appendix A8) says one cut rarely killed outright, and the rules as written already reproduce that. If you extend Rule 2 to thrusts, a long spear kills with 38 torso hits in 100 and a dagger with 4 (both with a +1d2 Damage Modifier, against Endurance 65). Cutting weapons kill mainly through the Bleed special effect, which is also what the data says.
 
 ## Playing It
 
-**Guns end scenes.** A torso hit from a rifle is a coin flip on death; a head hit is nearly always fatal. Players will — and should — behave like people who know this: they take cover, they avoid fair fights, they ambush, they negotiate, they run. That is the genre.
+**Guns end scenes.** A rifle hit to the torso is more likely than not to kill; a rifle hit to the head nearly always does. Players will — and should — behave like people who know this: they take cover, they avoid fair fights, they ambush, they negotiate, they run. That is the genre.
 
 **The first shot matters most.** Surprise, cover and aim win gunfights. Use *Mythras*'s existing rules for Aim, cover and Pin Down generously; they now carry real weight.
 
+**Not everyone who is shot falls down.** A fatal wound to the abdomen is delayed: the victim keeps going for a few rounds before collapsing. Only hits to the brain, the heart and the great vessels stop people at once.
+
 **Most of the dying happens later.** A Major Wound to the torso kills in a number of Combat Rounds equal to twice the Healing Rate unless treated. That window is the drama: tourniquets in the stairwell, a doctor who asks no questions, a getaway driver who has to choose between the hospital and the border.
 
-**Limbs are survivable — mostly.** Most hits land on arms and legs. A pistol round through the thigh usually leaves the leg working: even a heavy pistol cripples a limb only about two times in five. Rifles are different: most rifle hits to a limb wreck it, and about one in six shatters the bone or opens a major artery. That is where Rule 5, the Bleed effect and a tourniquet come in.
+**Limbs are survivable — mostly.** Most hits land on arms and legs. A .22 in the arm shatters it one time in ten and never in the leg; a 9mm shatters an arm one time in three. A limb kills only when a Critical shatters it and opens an artery. Rifles are different: most rifle hits to a limb wreck it.
 
 **Luck Points are body armour for protagonists.** If your table wants Bond rather than *Day of the Jackal*, give the heroes an extra Luck Point or two and keep everything else.
 
@@ -109,7 +143,7 @@ Keep the core weapon table. The evidence (Appendix A7) says one cut rarely kille
 
 # Appendix: Where the Numbers Come From
 
-Everything above was derived from published trauma data. This appendix shows the evidence, the model used to turn it into dice, and the points where the evidence is weak. Sources are listed in full in A15.
+Everything above was derived from published trauma data. This appendix shows the evidence, a single table of estimates by weapon and location (A2), the model used to turn it into dice, and the points where the evidence is weak. Sources are listed in full in A16.
 
 ## A1 · Three ways to measure "lethal"
 
@@ -121,7 +155,78 @@ Published mortality figures for gunshot wounds measure three different things, a
 
 The gap is large. In the United States, more than half of all firearm deaths other than suicides happen before the victim reaches any medical facility — 51.8% in 1999, rising to 56.6% in 2021. Among US combat deaths in 2001–2011, 87% happened before a treatment facility. Wherever possible, One Angry Shot is calibrated to the first measure.
 
-## A2 · Civilian evidence by body region
+## A2 · Estimates by weapon and location
+
+This table is the reference the rules are calibrated against: the best current estimate of what one hit does, by weapon and hit location. Measured values are used where they exist. Elsewhere, values are extrapolated from neighbouring cells by the steps stated below, so that every figure can be traced to a source or a stated step.
+
+**Definitions**
+- **Lethal:** death within hours without surgery or a tourniquet. Most sources report deaths after treatment; those figures are raised to an untreated value as described below. Later death from abdominal infection is excluded here and handled by Rule 6.
+- **Disabled:** physiologically out of action within about one minute. For a limb, the limb is useless: a long-bone fracture, or a major nerve or artery injury. For the head and torso, the classification of Karger: immediate incapacitation requires disruption of the brain or upper cervical spinal cord; rapid incapacitation follows wounds of the heart, thoracic aorta or pulmonary artery; wounds of other organs and vessels incapacitate late. Collapse from pain or fear is excluded, because no reliable data exist.
+- **Locations** follow *Mythras*. The head includes the face and neck. Torso hits include tangential wounds: in one series of 277 abdominal gunshot wounds, 14% had not entered the abdominal cavity.
+
+Each cell gives **lethal % / disabled %**. Cells in bold rest on measured data for that weapon and location; the others are extrapolated.
+
+| Weapon | Head | Chest | Abdomen | Arm | Leg |
+|---|---|---|---|---|---|
+| Small-calibre pistol (.22–.32) | 40 / 65 | 19 / 12 | 15 / 5 | **0.5 / 12** | **1 / 12** |
+| Service pistol (9mm, .38) | **60 / 80** | 35 / 20 | **25 / 10** | **1 / 25** | **3 / 25** |
+| Heavy pistol (.45, .357) | **73 / 88** | 50 / 30 | 35 / 12 | 2 / 38 | 5 / 38 |
+| Intermediate rifle (5.56mm, 7.62×39) | 90 / 95 | 50 / 40 | 45 / 20 | 3 / 65 | 6 / 65 |
+| Full-power rifle (7.62 NATO, .30-06) | **90 / 95** | **60 / 50** | **55 / 25** | **4 / 75** | **8 / 75** |
+| Heavy rifle (.50, 12.7mm) | 100 / 100 | 92 / 90 | 88 / 75 | 25 / 95 | 30 / 95 |
+| Musket or Minié rifle | 85 / 92 | **55 / 45** | **40 / 20** | 4 / 75 | **10 / 75** |
+| Shotgun, 5 m or less | 95 / 100 | **90 / 80** | **85 / 60** | 10 / 80 | 20 / 80 |
+| Shotgun, 5–12 m | 60 / 80 | 25 / 15 | 20 / 8 | 1 / 25 | 2 / 25 |
+| Shotgun, beyond 12 m | 5 / 30 | 1 / 3 | 1 / 2 | 0 / 3 | 0 / 3 |
+
+### Service pistol: the anchor row
+
+Modern civilian data come mostly from 9mm, .380 and .38 rounds, so this row is set first.
+
+- **Head, 60% lethal.** Among Boston shooting victims of 2010–14 with a single wound to the head or neck, 46–53% died with treatment (derived here from Braga and Cook's Table 2, weighting their sampled nonfatal cases back to the population). Zimring's 1970 Chicago figures for .38 wounds of the head and chest are 55–76%. Treatment changes little for the head, because brain wounds that kill are rarely treatable.
+- **Chest, 35% lethal.** Boston single wounds to the chest, back or abdomen killed 13–16% with treatment, and most of those deaths are wounds of the heart and great vessels, which kill 95–97% of victims regardless of calibre. Survivors usually need treatment: 80% of one series of 250 chest gunshot wounds needed a chest drain and 16% a thoracotomy. Roughly doubling the treated rate gives 35%, between the Boston figure and the 48% measured for chest wounds of all intents in Galveston.
+- **Abdomen, 25% lethal within hours.** Treated mortality is 10–20% (277 cases, 1968–73: 10%; Zimring, .38: 20%). Early deaths come from bleeding from the major vessels and liver. 86% of abdominal gunshot wounds injure an abdominal organ, which is why Rule 6 exists.
+- **Arm 1%, leg 3% lethal; both 25% disabled.** Disabled is derived in A12. Treated deaths from limb wounds are 0.3% (Boston); the untreated figure adds torn major arteries left to bleed. The split between arm and leg follows Korea's 0.9% and 1.6%.
+- **Disabled.** Head: brain penetration incapacitates immediately, so disabled is the lethal share plus about half of non-lethal head hits (fractures of the jaw and face, concussion, blood in the eyes). Chest: wounds of the heart, aorta or pulmonary artery, plus the spinal cord, about 20%. Abdomen: abdominal wounds incapacitate late, about 10%.
+
+### Other pistol calibres
+
+Each service-pistol figure is converted to odds and divided by 2.36 for small calibres or multiplied by 1.84 for heavy calibres: the averaged lethality gradients of Zimring and of Braga and Cook (A12). The results fall inside Zimring's measured head-and-chest ranges (small calibres 26–49%, .38 55–76%, larger 63–83%). Two adjustments are reasoned rather than scaled:
+
+- **Head.** Once a bullet is in the brain, calibre no longer predicts death: in the NIH Traumatic Coma Data Bank (151 patients) neither calibre nor range affected mortality, and the volume of the wound track through the brain is not related to calibre. Calibre acts through the chance of getting through the skull. The documented cases of victims still able to act after a penetrating head wound are more than 70% .22 or .25 rounds. Small-calibre disablement is set lower accordingly.
+- **Small-calibre abdomen** is set at 15% rather than the scaled 12%, because Zimring measured 13–28% for small calibres with treatment.
+
+### Rifles
+
+- **Full-power rifle.** Korean War deaths per bullet hit were head 60%, chest 35% and abdomen 33% (A4). Corrected for the killed in action with no recorded weapon or wound, these become roughly 85–90%, 50% and 50%. Bellamy found 72% for penetrating chest wounds. The table takes 90%, 60% and 55%.
+- **Intermediate rifle.** About 55% of the energy of a full-power round (about 1,800 J against 3,300 J), and a 5.56mm bullet often travels 12 cm or more before it yaws (Fackler), so torso figures are set 10 points lower. The head is unchanged: any rifle round penetrates the skull.
+- **Limbs.** Korea's limb deaths with evacuation were 0.9% for the arm and 1.6% for the leg. Without treatment the figure is several times higher: limbs were the source of 13.5% of fatal bleeding in combat deaths of 2001–11 (A9). The table takes three to five times the Korean figure. Disabled is derived in A12.
+
+### Musket
+
+Union records give 62% mortality for penetrating chest wounds and 87% for abdominal wounds, much of it from later infection, and 29,980 amputations from 174,206 gunshot wounds of the limbs (A6). Chest is set at 55% and abdomen at 40% for deaths within hours; Rule 6 supplies the later deaths. The leg is set at 10% because shattered femurs killed often without modern surgery. There are no head data; 85% assumes the heavy ball penetrates the skull but deforms and tumbles less than a rifle bullet.
+
+### Heavy rifle
+
+No clinical series of .50-calibre wounds was found, so this row is reasoned throughout. The round delivers about 15–18 kJ, roughly five times a full-power rifle round. At that energy the temporary cavity tears tissue far from the bullet's path, so a torso hit should be fatal almost regardless of what it strikes, and a limb hit often amounts to traumatic amputation: lethal without treatment 25–30%, disabling nearly always.
+
+### Shotguns
+
+Sherman and Parrish's range classes give 85–90% mortality within about 5 m, 15–20% at 5–12 m and 0–5% beyond 12 m, for the whole body (A5). Within 5 m most fatal hits are to the torso, so chest and abdomen take the top of the band; a charge at that range destroys a limb (A12), so limb deaths are set at 10–20%. At 5–12 m the row follows the service pistol, except that pellets in the face and eyes make the head comparably dangerous. Beyond 12 m pellets stop at the fascia, so lethality is near zero, but pellets in the face and eyes still disable.
+
+### From treated to untreated
+
+Untreated lethality was estimated by adding back the deaths that treatment prevents: for the head, little (deaths from brain wounds are largely untreatable); for the chest, roughly double the treated figure (most survivors needed a chest drain or thoracotomy); for the abdomen, early bleeding only, with infection left to Rule 6; for limbs, three to five times the treated figure (bleeding controlled by a tourniquet or surgery).
+
+### Confidence
+
+- **Strong:** pistol head figures; service-pistol limb outcomes; Korean rifle figures by region; Civil War limb amputations; close-range shotgun lethality overall.
+- **Moderate:** the division of torso lethality between chest and abdomen, which no source reports by calibre; it rests on the anatomy of fatal wounds (heart and great vessels in the chest) and on Galveston's chest figure.
+- **Weak:** disablement of head and torso for every weapon; the intermediate rifle torso; the musket head; shotgun limbs.
+
+The rules approximate this table using the core *Mythras* wound system; A11 shows where they depart from it.
+
+## A3 · Civilian evidence by body region
 
 | Region | Approximate chance of death once hit | Evidence |
 |---|---|---|
@@ -134,7 +239,7 @@ The gap is large. In the United States, more than half of all firearm deaths oth
 
 Two findings shaped the rules. First, what kills is the **structure** struck, not the region: brainstem, heart and the large arteries account for most deaths. Second, intent and range matter as much as anatomy — about 90% of self-inflicted gunshot wounds are fatal, against about 32% of assaults and 10% of accidental shootings (California, 1995–96). A thriller assassin shooting from close range at an unaware target is closer to the first figure than the second.
 
-## A3 · Military evidence: the best data there is
+## A4 · Military evidence: the best data there is
 
 The single most useful table in the literature is in the US Army Surgeon General's history of the Korean War. It gives the chance of death among **all men hit** — killed in action plus wounded — cross-tabulated by body region and weapon.
 
@@ -159,7 +264,7 @@ Three more military findings matter:
 - **Limbs take two-thirds of all hits and cause under 12% of deaths.**
 - **Bullets are 1.5–2 times as lethal per hit as shell fragments** in every central region, and the gap persists in modern data: UK penetrating head injuries 2003–2011 — 41.5% survived gunshot wounds, 63.8% survived blast fragments.
 
-## A4 · Weapon and calibre
+## A5 · Weapon and calibre
 
 **Calibre.** Braga and Cook studied five years of Boston criminal shootings. They first showed that calibre was unrelated to the number of wounds or where they landed, so that larger calibres were not simply fired more often or more accurately. Compared with small calibres (.22, .25, .32), the odds of death were **2.25 times** higher for medium calibres (.38, .380, 9mm) and **4.54 times** higher for large calibres (.357, .40, .44, .45, 10mm, 7.62×39). Their simulation suggests that restricting shooters to small calibres would have cut homicides by about 40%. Zimring found almost the same gradient in Chicago in 1970: per single-wound attack, 7% of .22 shootings killed, 18% of .38 shootings and 27% of larger calibres. That gradient sets the three pistol rows.
 
@@ -167,11 +272,11 @@ Three more military findings matter:
 
 **Shotguns.** Sherman and Parrish's classic classification of shotgun wounds by range gives 0–5% mortality at long range, where pellets stop at the fascia; 15–20% at 5–12 m; and **85–90%** under about 5 m, where the charge strikes as a single mass. The three shotgun rows reproduce those bands directly.
 
-## A5 · Black powder
+## A6 · Black powder
 
-Union army records from the American Civil War give mortality of about **62%** for penetrating chest wounds and **87%** for penetrating abdominal wounds, much of it from infection days later. Smoothbore balls are slow but very heavy, and they shattered bone; the war's reputation for amputation comes from that. The musket row therefore shares the full-power rifle's damage. Union surgeons recorded about 30,000 amputations against 174,206 gunshot wounds of the limbs, roughly one in six, which sets the musket's 17% chance of a Major Wound to a limb (A11). Rule 6 covers the slow deaths.
+Union army records from the American Civil War give mortality of about **62%** for penetrating chest wounds and **87%** for penetrating abdominal wounds, much of it from infection days later. Smoothbore balls are slow but very heavy, and they shattered bone; the war's reputation for amputation comes from that. The musket row therefore has nearly the full-power rifle's damage. Union surgeons recorded about 30,000 amputations against 174,206 gunshot wounds of the limbs, roughly one in six, which sets the musket's 17% chance of a Major Wound to a limb (A12). Rule 6 covers the slow deaths.
 
-## A6 · Arrows and armour
+## A7 · Arrows and armour
 
 The best data on arrow wounds is Joseph Bill's 1862 report from the American frontier: 80 arrow wounds, small numbers, but carefully recorded.
 
@@ -179,63 +284,67 @@ The best data on arrow wounds is Joseph Bill's 1862 report from the American fro
 - **Abdomen:** 1 of 21 survived — about 90% died, usually of peritonitis.
 - **Limbs:** under 5% died.
 
-The chest figures are the origin of Rule 1. Lethality is not a smooth function of damage: it is the question of whether the point reached something vital, and Mythras already has a roll for that — the opposed Endurance test on a Serious Wound.
+The chest figures are the origin of Rule 2. Lethality is not a smooth function of damage: it is the question of whether the point reached something vital, and Mythras already has a roll for that — the opposed Endurance test on a Serious Wound.
 
 For armour, modern tests put the energy needed to defeat riveted mail at about 100–120 joules, and about 175 J for 2 mm of plate. A heavy longbow delivers roughly 70–100 J. So a war bow should penetrate mail only marginally at short range and should be effectively stopped by plate. With the One Angry Shot dice, a longbow with a +1d4 Damage Modifier kills with 3% of torso hits through mail (6 AP) and 1% through plate (8 AP): marginal, and nearly nothing.
 
-## A7 · Melee
+## A8 · Melee
 
 The melee evidence is thin. The mass grave from the Battle of Towton (1461) shows 113 wounds on 28 skulls — 73 cutting, 28 blunt, 12 puncture — and 96% of skulls injured. Victims typically took several blows: one man survived five blade blows to the head before the fatal ones, and others show six, eight and thirteen. Single cuts rarely killed outright. Under the rules as written, a longsword with a +1d2 Damage Modifier kills with 6% of head hits and essentially no torso hits, rising to 19% of head hits with +1d4 — consistent with Towton.
 
-Modern stab wounds kill about 2–8% of victims, and stab wounds through the mediastinum are about one-sixth as lethal as gunshot wounds through the same region. Rule 1 applied to thrusts makes a dagger kill with 12% of torso hits — slightly generous against that data, which is why it is optional.
+Modern stab wounds kill about 2–8% of victims, and stab wounds through the mediastinum are about one-sixth as lethal as gunshot wounds through the same region. Rule 2 applied to thrusts makes a dagger kill with 4% of torso hits (+1d2 Damage Modifier, against Endurance 65), within that range.
 
-## A8 · Armour, bleeding and time
+## A9 · Armour, bleeding and time
 
 - **Body armour changes which wounds happen more than how lethal each wound is.** From WWII and Vietnam to Iraq and Afghanistan, the share of thoracic wounds fell by about half. Of 93 fatal wounds to US Marines in Iraq (2003–05), 74 struck the shoulders or parts of the torso the ceramic plates did not cover.
 - **Bleeding causes about 91% of potentially survivable combat deaths**, and the source of fatal bleeding is the trunk in 67% of cases, junctional areas (groin, armpit, base of neck) in 19%, and limbs in 13.5%.
 - **Overall case fatality in war fell steadily with medicine**: about 19–28% in WWII, 19–22% in Korea, 15.8% in Vietnam, and about 10% in Iraq and Afghanistan. Your setting's medicine, not its weapons, sets most of this number.
 
-## A9 · Why each rule is there
+## A10 · Why each rule is there
 
 The rules are short, but each one is doing a specific job. This section sets out what that job is, what the core rules do instead, and what evidence the rule answers to.
 
 ### The problem the rules solve
 
-In *Mythras*, an average human's head and each leg have the same Hit Points (5). Damage dice cannot tell them apart: any dice that make a head hit as deadly as it really is (60–90%) would take off legs at the same rate, and a gunshot wound to a leg is fatal about 1% of the time. The evidence in A2 and A3 says that **where** a bullet lands matters far more than **how hard** it hits. So realism needs a rule that changes the outcome by location, not just bigger dice.
+In *Mythras*, an average human's head and each leg have the same Hit Points (5), and an arm has fewer (4). Damage dice cannot tell them apart: any dice that make a head hit as deadly as it really is (60–90%) would wreck limbs at the same rate, and a gunshot wound to a limb is fatal about 1% of the time. The evidence in A3 and A4 says that **where** a bullet lands matters far more than **how hard** it hits. The rules therefore keep the core wound system and damage dice, and change what a wound means at each location.
 
-### What "a kill" means here
+### Rule 1 · Brain Shot
 
-The core rules already treat a Major Wound to the head or torso as a death clock: fail an Endurance roll and die at once, or die within a few rounds without treatment. These rules therefore define a kill as **a Major Wound to the head, chest or abdomen**: a wound that is fatal unless someone acts fast. That is close to what the military figures count as killed in action, and it is what every percentage in this supplement measures.
+**What it does.** A Serious Wound to the head from a firearm is automatically Major. A lesser head hit still calls for the core roll against unconsciousness.
 
-### Rule 1 · Penetrating Wound
+**Why.** Penetrating gunshot wounds of the brain kill 85–90% of victims, and once a bullet is in the brain calibre no longer predicts death (A2). In this rule a Serious Wound stands for penetration and anything less for a graze, so head lethality is the chance of reaching the head's Hit Points, which rises with calibre as the evidence does. Grazes and wounds of the face and jaw often stun without killing; the core unconsciousness roll covers them. Shotgun pellets beyond 12 m rarely pass the skin (A5), so they are exempt.
 
-**What it does.** A Serious Wound to the chest, abdomen or head from a firearm, arrow or bolt triggers the usual opposed Endurance roll against the attack roll. If the victim loses, the wound becomes Major. In the core rules, the same roll only decides whether the victim falls unconscious.
+### Rule 2 · Penetrating Wound
 
-**Why.** Penetrating torso wounds tend to go one of two ways. Either the missile crosses the heart, a great vessel, the liver or the lung's central vessels, or it misses them, and the wound is survivable. Bill's 1862 arrow cases show this sharply: four of six arrows that penetrated a lung killed, while none of the nine other chest wounds did. In the rule, a Serious Wound stands for "it got in", and the opposed roll decides "did it hit something vital?" With the victim losing about half the time, torso lethality becomes roughly *P(Serious) × ½ + P(Major outright)*. That reaches 30–60% across the firearms, matching Korea's per-hit thorax and abdomen rates (33–35% as recorded, about 50% once missing records are corrected for; see A3).
+**What it does.** A Serious torso wound from a firearm, arrow or bolt calls for the core opposed Endurance roll against the attack roll, at a grade set by the weapon; losing makes the wound Major. The chest roll is one grade harder, and a fatal abdominal wound from a firearm is delayed.
 
-**Why opposed against the attack roll.** A better shot places the round better. A professional, the Jackal rather than a panicked amateur, should kill more often with the same weapon, and the opposed roll gives that without a separate rule.
+**Why.** Penetrating torso wounds tend to go one of two ways: either the missile crosses the heart, a great vessel or the liver, or it misses them, and the wound is survivable. Bill's 1862 arrow cases show this sharply: four of six arrows that penetrated a lung killed, while none of the nine other chest wounds did. In the rule a Serious Wound stands for "it got in", and the opposed roll decides "did it hit something vital?" A better shot places the round better, so the attack roll still matters.
 
-**Why limbs are left out.** Limb hits kill around 1–2% of the time in every dataset in A2 and A3, nearly always by bleeding that a tourniquet stops. Limbs have their own rule, Rule 5.
+**Why grades.** The victim's Endurance is opposed by an attack roll that has already succeeded, so at Standard an ordinary adult loses about 80% of the time and almost every torso wound would be fatal. Each weapon's grade was set, together with its damage, so that the chances per hit come out close to the evidence (A11). Grades are calibration, not a measure of the weapon's power: muskets and shotguns at middle range are Very Easy, pistols and rifles Easy, the heavy rifle and the close-range shotgun Hard.
 
-**Why it replaces the unconsciousness roll.** One roll is quicker at the table than two. A victim who loses has a Major Wound and is out of the fight anyway.
+**Why the chest is harder.** The chest holds the heart and great vessels, and the evidence puts its lethality above the abdomen's (A2). In *Mythras* the chest has more Hit Points than the abdomen, so without this adjustment the abdomen would be the more lethal location.
 
-### Rule 2 · Brain Shot
+**Why delayed abdominal deaths.** Wounds of the brain incapacitate at once, and wounds of the heart and great vessels within seconds, but fatal wounds of the abdominal organs only after minutes (Karger). A victim shot through the liver may keep fighting. The core Major Wound incapacitates at once; the delay lets the game show what the evidence describes.
 
-**What it does.** A Serious Wound to the head from a firearm is automatically Major.
+**Why limbs are left out.** Limbs have their own rule, Rule 3.
 
-**Why.** Penetrating gunshot wounds to the head kill 78–90% of victims (Bellamy; civilian neurosurgical series). Korea's lower 60% per head hit includes glancing wounds and grazes. In this rule a Serious Wound stands for penetration and anything less for a graze, so head lethality is simply the chance of 5 or more damage: 75% for a service pistol and 100% for rifles. That matches the evidence without needing a roll.
+### Rule 3 · Limb Wounds
 
-**How it works with the core rules.** The core rules already let a shooter choose the hit location, without a Critical, at Close range against a target who is stationary or unaware. Combined with this rule, an assassin's prepared shot is usually decisive, which is exactly what the genre needs. The defence against it is the same as in real life: do not be stationary, unaware and in range.
+**What it does.** Firearms never sever limbs. A Serious limb wound calls for no Endurance roll; a wound of twice the limb's Hit Points shatters the limb, which is then useless but not fatal.
 
-### Rule 3 · Bullets Impale on a Critical
+**Why damage alone decides limbs.** An Endurance roll against limb damage makes the outcome depend on the victim's toughness: in testing (A11), a trained soldier would have shrugged off almost every pistol wound to a limb, which no evidence supports. Fitness does not stop a bullet breaking bone. Under this rule toughness acts only through Hit Points, as in the core rules, and the core Major threshold becomes the point at which the bone breaks. The evidence is that about a quarter of handgun wounds to a limb disable it (A12); a service pistol's damage reaches twice an arm's Hit Points about a third of the time and twice a leg's about a sixth.
 
-**What it does.** Firearms may take Impale only on a Critical Success.
+**Why no death clock.** In the core rules a Major Wound to a limb severs it and kills without treatment. Bullets rarely do either: about 1% of limb hits kill (A3, A4). Death from a limb wound is death from a torn artery, which Rule 4 handles.
 
-**Why.** A bullet cannot normally be parried, so a firearm hit nearly always earns its shooter a special effect. If Impale ("roll damage twice and keep the better") were allowed, it would apply to almost every hit. That would quietly shift every damage distribution upwards, adding 10–15 points of lethality, and double-count on top of dice fitted for a single roll. Impale's other effect, a weapon lodged in the wound, does not apply to bullets anyway: the core rules note they are too small for it. The core rules already restrict Bleed for firearms to Criticals, because bullets leave narrow wound tracks. Rule 3 applies the same reasoning to Impale. A Critical Impale stands for the rare round that finds something vital.
+### Rule 4 · Bullets
 
-### Rule 4 · Armour Against Guns
+**Why Impale only on a Critical.** A bullet cannot normally be parried, so a firearm hit nearly always earns its shooter a special effect. If Impale ("roll damage twice and keep the better") were allowed on every hit, it would apply to almost every hit.
 
-**Why.** Damage dice that fit unarmoured lethality make muskets bounce off plate and let soft vests stop rifle rounds, and both are wrong. A musket ball at close range carries several times the energy a war bow delivers, and soft vests are rated only against handgun rounds (A5, A6). Halving medieval armour against muskets and rifles, and capping soft vests at 2 AP against rifles, corrects both without new damage dice. This is a design judgment rather than a fitted result.
+**Why Bleed only on a Critical that shatters a limb.** The core rules allow Bleed for firearms on any Critical. In testing that added a bleeding death to 4–9% of all hits, including .22 hits to the arm, far above the 1–3% of handgun limb wounds that damage a major artery. A torn artery usually comes with a broken bone (Berg: fracture nearly doubles the odds of arterial injury), so Bleed is tied to the shattered limb.
+
+### Rule 5 · Armour Against Guns
+
+**Why.** Damage rises with the energy of the round, so armour can be rated in terms of the ballistic standards: a soft vest stops handgun rounds, a ballistic helmet stops most of them, and a rifle plate stops rifle rounds but covers only the chest. Soft vests are rated only against handgun rounds, so they count 2 AP against rifles. Medieval armour is halved against muskets and rifles because a musket ball carries several times the energy of a war-bow arrow (A6, A7). The values are design judgments set against the damage scale; A11 shows what they do.
 
 ### Cover and shields
 
@@ -243,90 +352,83 @@ The core rules already treat a Major Wound to the head or torso as a death clock
 
 **Why bands, not numbers, for cover.** The core rules already say cover blocks to the extent of its own protection. What players need is a sense of which cover actually stops bullets, and that is often not what people assume: car doors and interior walls conceal but stop almost nothing, while an engine block stops nearly everything. The three bands are guidance drawn from common ballistic knowledge, not fitted values.
 
-**Why shields follow Rule 4.** The core rules already treat shields against firearms as portable cover and suggest an Armour Point value instead of a Size. Halving wooden shields against muskets and rifles applies the same reasoning as Rule 4: shields did little against musket balls, which is part of why they disappeared from gunpowder battlefields. Ballistic shields are rated the same way as vests, so they follow the vest rule.
-
-### Rule 5 · Limb Wounds
-
-**What it does.** For firearm hits to an arm or leg, a d100 roll against the weapon's Limb values replaces the core Endurance roll and the core Hit Point threshold for a Major Wound.
-
-**Why.** The dice that make torso and head hits realistically deadly are too big for limbs. Under the core rules, the One Angry Shot dice would leave a limb useless after 53% of service-pistol hits and make a quarter of them Major Wounds: severed or shattered limbs, fatal without treatment. In civilian handgun series, about one limb wound in five breaks a bone, and about one in twenty damages a major artery (A11). The limb outcome is a question of what the bullet passed through, not of how hard the victim is, so a direct percentage per weapon is more honest than an Endurance roll. Each Limb value is the evidence target divided by the chance of reaching a Serious Wound, so the per-hit figures in the weapon table come out exactly on target. Armour still matters: a round it stops never reaches the roll. A11 derives every number.
-
-**What the outcomes stand for.** A Major Wound is a shattered long bone or a torn major artery: the injuries that ended in amputation or death before modern surgery. A useless limb is a broken bone, or a cut major nerve or artery. A working limb is a wound through muscle alone, which is most handgun wounds.
+**Why shields follow Rule 5.** The core rules already treat shields against firearms as portable cover and suggest an Armour Point value instead of a Size. Halving wooden shields against muskets and rifles applies the same reasoning as Rule 5: shields did little against musket balls, which is part of why they disappeared from gunpowder battlefields. Ballistic shields are rated the same way as vests, so they follow the vest rule.
 
 ### Rule 6 · Gut Wound (optional)
 
-**Why.** Before modern surgery, abdominal wounds killed mostly in the days after the fight, from peritonitis: 87% in the Civil War and about 90% for Bill's arrow cases. The core rules have no slow killer of that kind, so this rule adds one for pre-modern settings.
+**Why.** Before modern surgery, abdominal wounds killed mostly in the days after the fight, from peritonitis: 87% in the Civil War and about 90% for Bill's arrow cases. 86% of abdominal gunshot wounds injure an abdominal organ. The core rules have no slow killer of that kind, so this rule adds one for pre-modern settings.
 
 ### Open design questions
 
 These are known soft spots, and playtest reports on them are welcome.
 
-1. **Endurance as the "vital hit" roll is a game proxy, not anatomy.** Fitness does not move a bullet away from the aorta, though it does help a victim survive what follows. A flat percentage per location would be more honest but plays worse. Using an existing roll keeps the rule short and gives the victim's player something to roll. Rule 5 takes the other approach for limbs, where precise targets mattered more; whether players prefer it is a playtest question.
-2. **The tables assume the victim loses half the time.** At the table, skill gaps move this. A 90% marksman against an average Endurance kills more often than the tables show, which is arguably right.
-3. **Winning the Rule 1 roll leaves the victim fully active.** Real gunshot victims often drop from shock, pain or fear even when the wound is not fatal. A gamesmaster who wants this can rule that winning still costs a level of Fatigue, or the victim's next turn.
-4. **What shooters spend ordinary special effects on.** With Impale, Bleed and (usually) Choose Location reserved for Criticals, a normal hit leaves the shooter with effects such as Stun Location. Whether that feels satisfying at the table has not yet been playtested.
+1. **Toughness counts for more than the evidence supports** in torso wounds, because Rule 2 uses the victim's Endurance (A11).
+2. **The Disabled outcomes count only physiological incapacitation.** Real gunshot victims often drop from shock, pain or fear even when the wound is not disabling. A gamesmaster who wants this can rule that any Serious Wound from a firearm costs the victim their next turn.
+3. **What shooters spend ordinary special effects on.** With Impale and Bleed reserved for Criticals, a normal hit leaves the shooter with effects such as Choose Location at Close range. Whether that feels satisfying at the table has not yet been playtested.
 
-## A10 · How the dice were fitted
+## A11 · How the dice were fitted, and tested
 
-**The target.** For each weapon, the chance that one hit to the chest or abdomen produces a Major Wound should match the evidence. The targets used:
+### Fitting
 
-| Weapon | Torso target | Source |
-|---|---|---|
-| Small-calibre pistol | 9–17% | Zimring 1972, per single-wound .22 attack (see *Small-calibre pistols*, below) |
-| Service pistol | ~30% | Civilian in-hospital mortality plus scene deaths |
-| Heavy pistol | ~46% | Braga & Cook gradient |
-| Intermediate rifle | ~50% | Korea bullets (33–35% per hit), corrected for missing records |
-| Full-power rifle, musket | ~60% | Bellamy's 72% for penetrating chest wounds as the ceiling; Civil War chest 62% |
-| Shotgun bands | 87% / 18% / 3% | Sherman & Parrish |
-| Light bow | ~25% | Bill: chest 27% overall |
-| War bow | ~35% | Heavier draw than Bill's plains bows |
-| Heavy crossbow | ~38% | Estimate; no lethality data found |
+**Targets.** The targets are the A2 estimates. Each weapon was fitted against the kind of victim its evidence describes: pistols and shotguns against an ordinary adult (CON 11, SIZ 13, so CON+SIZ 21–25: head 5, chest 7, abdomen 6, each arm 4, each leg 5 HP; Endurance 45, which is CON×2 plus ordinary skill), shot by a 60% shooter; rifles and muskets against a soldier (CON+SIZ 26–30: head 6, chest 8, abdomen 7, each arm 5, each leg 6 HP; Endurance 65), shot by a 70% shooter.
 
-**The model.** For an average human (CON+SIZ 21–25: head 5, chest 7, abdomen 6, each arm 4, each leg 5 HP), compute the exact probability distribution of damage for every candidate dice expression from 1d4 to 4d12+12, and the resulting probability of Serious and Major Wounds at each location. The victim is assumed to lose the opposed Endurance roll half the time. The calculator is linked in A13.
+**The opposed roll.** The victim's Endurance is opposed by the attack roll that hit, which has already succeeded. The victim loses unless they beat it: a better level of success, or the same level with a higher roll. For a 60% shooter, an ordinary adult loses 82% of the time at Standard, 61% at Easy and 40% at Very Easy.
 
-**Why damage dice alone fail.** In *Mythras*, the head and each leg have the same Hit Points. Any dice large enough to make torso hits realistically deadly also make head and leg hits equally deadly — which gives a pistol a 60–90% chance of shattering or severing a leg. Real limb wounds are almost never fatal. No choice of dice escapes this, because the problem is structural.
+**Search.** For each weapon, every damage expression from 1d4−2 to 3d12+8 was combined with every Endurance grade from Very Easy to Formidable, and the chances per hit were computed exactly. The combination chosen came closest to the targets for head, chest and abdomen lethality and limb disablement, subject to two conditions: mean damage must rise with the power of the weapon, and a soft vest (7 AP) must stop torso wounds from service and heavy pistols. Grades were then simplified to the nearest of three steps, at a small cost in fit.
 
-**The fix.** Rules 1–3 decouple torso and head lethality from the dice, and Rule 5 sets limb outcomes directly from the evidence, so the dice only have to fit the torso. A9 explains each rule in full, and A11 shows the limb calibration.
+**Results against targets** (lethal %, and limb shattered %):
 
-### Small-calibre pistols
+| Weapon | Damage | Grade | Victim | Head | Chest | Abdomen | Arm | Leg |
+|---|---|---|---|---|---|---|---|---|
+| Small-calibre pistol | 1d10−2 | Easy | adult | 40 (40) | 16 (19) | 18 (15) | 10 (12) | 0 (12) |
+| Service pistol | 1d12−1 | Easy | adult | 58 (60) | 34 (35) | 31 (25) | 33 (25) | 17 (25) |
+| Heavy pistol | 1d12 | Easy | adult | 67 (73) | 41 (50) | 39 (35) | 42 (38) | 25 (38) |
+| Intermediate rifle | 2d12−2 | Easy | soldier | 85 (90) | 58 (50) | 51 (45) | 62 (65) | 46 (65) |
+| Full-power rifle | 2d12 | Easy | soldier | 93 (90) | 69 (60) | 63 (55) | 75 (75) | 62 (75) |
+| Heavy rifle | 3d10+2 | Hard | soldier | 100 (100) | 97 (92) | 97 (88) | 96 (95) | 92 (95) |
+| Musket | 2d12−1 | Very Easy | soldier | 90 (85) | 47 (55) | 55 (40) | 69 (75) | 54 (75) |
+| Shotgun, 5 m or less | 2d12 | Hard | adult | 96 (95) | 87 (90) | 91 (85) | 85 (80) | 75 (80) |
+| Shotgun, 5–12 m | 1d12−1 | Very Easy | adult | 58 (60) | 26 (25) | 20 (20) | 33 (25) | 17 (25) |
+| Shotgun, beyond 12 m | 1d6 | Very Easy | adult | 0 (5) | 0 (1) | 7 (1) | 0 (3) | 0 (3) |
 
-The calibration target for small-calibre pistols (.22 LR, .25 ACP, .32 ACP) is Zimring's analysis of 1,115 police-reported shootings in Chicago, March to July 1970, the only source found that reports case fatality per single-wound attack by calibre and wound region. For .22 attacks the estimated case fatality was 16% for wounds of the head and chest (n = 69), 17% for the abdomen, back and neck (n = 52), 0% for the limbs (n = 170) and 7% overall (n = 291); .25 and .32 attacks gave 10% overall. These rates include deaths after hospital treatment and attacks producing only superficial wounds. Zimring's known-calibre subset, which omits nonfatal attacks of unknown calibre, gives an upper bound of 36% for the head and chest. Braga and Cook independently found odds of death 2.25 times higher for medium calibres and 4.54 times higher for large calibres than for small calibres (Boston, 2010–2014; calibre was shown to be unrelated to wound number and location, which were therefore not entered in the model); Zimring's data give 2.46 and 4.14. No clinical study reports limb outcomes by calibre.
+A2 targets in brackets.
 
-Damage of 1d8−1 (range 0–7, mean 3.5) was selected by exact enumeration of candidate expressions under Rules 1 and 2 against Zimring's single-wound rates, for an average human (head 5, chest 7, abdomen 6, arm 4, leg 5 HP) with the victim losing the opposed Endurance roll at p = 0.5. Results: head 38%, chest 6%, abdomen 12%, head and chest combined (weighted by hit location) 19%, any single hit 6.6%; for CON+SIZ 26–30, head 25% and torso 3%. The previous value, 1d8, gave 28% for the head and chest against the observed 16%. Expressions that fit more closely (1d8 or 2d3+1 without Rule 2) require exempting small calibres from Brain Shot and were rejected to keep the rule set uniform. Limb outcomes follow Rule 5: per-hit targets of 12% useless and 2% Major Wound are the service-pistol targets (25%, 5%) with odds divided by 2.36, the mean of the two calibre gradients; with P(Serious or worse) = 0.4375 for 1d8−1 the Limb values are 05/27. Armour of 2 AP or more reduces torso lethality to 0%. Zimring's per-region rates rest on small cells and on his redistribution of unknown-calibre nonfatal attacks, and they describe treated victims, so the untreated Major Wound rate should be equal or higher; the abdominal (12% against 17%) and overall (6.6% against 7%) figures place 1d8−1 at the lower end of the defensible range.
+### Tests with characters
 
-**Results against targets** (unarmoured average human; the second figure in each pair is for a fit soldier, CON+SIZ 26–30):
+The rules were tested by exact calculation on four characters built to the *Mythras Imperative* rules: the ordinary adult, the soldier, a hardened hero (CON 15, SIZ 15, Endurance 80) and a brute (CON 18, SIZ 18, Endurance 85), each shot by a 60% shooter. Figures are lethal % for head / chest / abdomen, then arm shattered % and arm lethal %.
 
-| Weapon | Damage | Torso target | Torso kill | Head kill | Limb lost | Limb Major |
-|---|---|---|---|---|---|---|
-| Small-calibre pistol | 1d8−1 | 9–17% | 9% / 3% | 38% / 25% | 12% / 8% | 2% / 2% |
-| Service pistol | 1d8+2 | 30% | 28% / 22% | 75% / 62% | 25% / 21% | 5% / 4% |
-| Heavy pistol | 1d10+3 | 46% | 43% / 33% | 90% / 80% | 38% / 34% | 9% / 8% |
-| Intermediate rifle | 2d4+4 | 50% | 50% / 44% | 100% / 100% | 65% / 65% | 12% / 12% |
-| Full-power rifle | 1d12+4 | 60% | 60% / 48% | 100% / 92% | 75% / 72% | 17% / 16% |
-| Shotgun, close | 3d10 | 87% | 88% / 81% | 100% / 99% | 70% / 70% | 25% / 25% |
+| Weapon | Adult | Soldier | Hero | Brute |
+|---|---|---|---|---|
+| Small-calibre pistol | 40 / 16 / 18; arm 10, 0.6 | 30 / 6 / 7; arm 0, 0 | 30 / 5 / 6; arm 0, 0 | 20 / 0 / 3; arm 0, 0 |
+| Service pistol | 58 / 34 / 31; arm 33, 2.0 | 50 / 21 / 14; arm 17, 0.6 | 50 / 17 / 13; arm 17, 0.5 | 42 / 11 / 10; arm 0, 0 |
+| Full-power rifle | 96 / 82 / 81; arm 85, 5.2 | 93 / 66 / 61; arm 75, 2.6 | 93 / 58 / 60; arm 75, 2.4 | 90 / 46 / 48; arm 62, 1.9 |
 
-The limb columns use Rule 5. Under the core limb rules the same dice would give a service pistol 53% / 25% and a full-power rifle 83% / 67%.
+**Armour** (soldier, 60% shooter; lethal % head / chest / abdomen): service pistol against soft vest and helmet 8 / 0 / 0; heavy pistol against soft vest and helmet 17 / 0 / 0; intermediate rifle against soft vest (2 AP under Rule 5) and helmet 54 / 43 / 36; full-power rifle against a rifle plate on the chest 93 / 3 / 61. The last reproduces the finding from Iraq that fatal wounds moved to the parts the plates did not cover (A9).
 
-**Torso kill through armour** (unarmoured average human; AP 2 / 4 / 6 / 7 / 8, before Rule 4):
+**Problems found in testing and fixed.** Unrestricted Bleed added a bleeding death to 4–9% of all hits, which led to Rule 4. An Endurance roll against limb wounds made trained characters almost immune to pistol wounds of the limbs, which led to Rule 3. Shotgun pellets at long range triggered Brain Shot a third of the time, which led to the exemption in Rule 1.
 
-| Weapon | AP 2 | AP 4 | AP 6 | AP 7 | AP 8 |
-|---|---|---|---|---|---|
-| Service pistol | 16% | 3% | 0% | 0% | 0% |
-| Heavy pistol | 28% | 18% | 8% | 2% | 0% |
-| Intermediate rifle | 36% | 14% | 2% | 0% | 0% |
-| Full-power rifle | 44% | 29% | 19% | 15% | 10% |
-| Shotgun, close | 80% | 70% | 58% | 52% | 45% |
-| War bow, +1d4 DM | 32% | 19% | 7% | 3% | 1% |
-| Heavy crossbow | 25% | 6% | 0% | 0% | 0% |
+### Where the rules depart from the evidence
 
-Pistols against a Type II vest (7 AP) and rifles against rifle plates (8–10 AP) come out at or near zero, as they should. The rows that come out wrong are rifles against soft vests and muskets against plate, which is what Rule 4 corrects.
+These are known and accepted, in exchange for keeping the core wound system.
 
-## A11 · Limb wounds by calibre
+- **Toughness counts for more than the evidence supports.** A trained soldier is about two-thirds as likely as an ordinary adult to die from a 9mm chest wound (21% against 34%), and a brute a third as likely. No study shows fitness changing what a bullet hits. This is the core Endurance roll at work, and it is how *Mythras* protects its heroes.
+- **Rifles against ordinary people run high.** Calibrated against soldiers, a full-power rifle kills an ordinary adult with 82% of chest hits, against about 60% in the military data.
+- **Legs suffer less than arms.** A leg has one more Hit Point than an arm, so shattering it takes two more points of damage: a .22 never shatters a leg (evidence about 12%), and a 9mm does so 17% of the time (about 25%).
+- **The abdomen runs above the evidence for pistols** (service pistol 31% against 25%), because it has fewer Hit Points than the chest.
+- **Head disablement is not modelled separately.** Grazes call for the core unconsciousness roll, which ordinary people usually lose, so a head hit from any pistol leaves the victim dead or unconscious about 75–90% of the time, at the top of the evidence range.
+- **Limb deaths come only from Criticals.** For pistols that gives 0.6–2.6% per arm hit, close to the evidence. For the heavy rifle it gives about 8%, against an estimated 25–30%: traumatic amputation is not modelled.
+- **The long-range shotgun** never wounds the chest (evidence 1%) and kills through the abdomen 7% of the time (1%).
 
-Rule 5 needs two numbers per weapon: the chance that a hit to an arm or leg leaves it **useless**, and the chance that it is a **Major Wound**. The medical literature does not measure either directly, but it measures what they stand for.
+### Bows and crossbows (Rule 2)
+
+Arrows and bolts use Rule 2 at Standard, with the dice in the bow table. Calculated for a 60% archer against a soldier (Endurance 65, the kind of victim in Bill's series), torso kill is light bow 22%, war bow 32% and heavy crossbow 52%, against targets of about 25%, 35% and 38% (Bill: chest 27% overall; the crossbow figure is an estimate).
+
+## A12 · Limb wounds by calibre
+
+This section derives the arm and leg columns of A2: the chance that a hit leaves the limb **useless** (Disabled), and the chance that it **kills without treatment** (Lethal). The medical literature does not measure either directly, but it measures what they stand for.
 
 - **Useless** ≈ a broken long bone, or a cut major nerve or artery. Fracture is by far the largest part.
-- **Major** ≈ a shattered bone or torn major artery: the wounds that ended in amputation, or in death by bleeding, before modern surgery.
+- **Lethal** ≈ a torn major artery left to bleed. A shattered bone without arterial injury disables but does not kill within hours.
 
 ### The evidence
 
@@ -355,15 +457,15 @@ No clinical study breaks limb outcomes down by handgun calibre. The only study f
 
 ### How each number was set
 
-**Service pistol (25% / 5%): the anchor.** Civilian limb gunshot series are dominated by 9mm, .38 and .380 rounds, so the pooled handgun figures describe this row.
+**Service pistol (useless 25%; lethal arm 1%, leg 3%): the anchor.** Civilian limb gunshot series are dominated by 9mm, .38 and .380 rounds, so the pooled handgun figures describe this row.
 
 1. **Fracture among admitted patients: 25%.** The patient-weighted average of Berg (22%, 6,987), Beidas (43%, 895), Kaya (35%, 123) and Burg (60%, 60) is 24.8%. Berg dominates because it is twelve times larger than the rest combined.
 2. **Per hit: about 19%,** after removing the quarter of limb wounds sent home without admission.
 3. **Plus nerve or arterial injury without a fracture: about 6%.** Beidas found nerve injury in 4% of wounds without a fracture; Bijwadia's figures imply about 6%. Arterial injury without fracture or nerve injury adds little, since most arterial injuries come with one or the other.
 4. **Useless: 25%.**
-5. **Major: 5%.** Pooled arterial injury is 6.6% among admitted limb wounds, about 5% per hit. Not every arterial injury threatens the limb (tibial artery injuries kill 0.8% of patients, common femoral 7.5%), but a shattered long bone is also Major, and the two roughly cancel.
+5. **Lethal: arm 1%, leg 3%.** Pooled arterial injury is 6.6% among admitted limb wounds, about 5% per hit. Not every arterial injury would kill untreated: injuries to the small arteries below the knee rarely do (tibial artery mortality 0.8%, common femoral 7.5%). Treated deaths from limb wounds are 0.3% (Boston, derived from Braga and Cook). About two-fifths of arterial injuries are taken as fatal untreated, 2% overall, divided between arm and leg in Korea's ratio (0.9% to 1.6%).
 
-**Small-calibre (12% / 2%) and heavy pistols (38% / 9%): the calibre gradient.** No limb data exists by calibre, so the measured calibre gradient in lethality was applied to the odds of each outcome. Two independent studies, half a century apart, measured it:
+**Small-calibre (useless 12%; lethal 0.5% / 1%) and heavy pistols (38%; 2% / 5%): the calibre gradient.** No limb data exists by calibre, so the measured calibre gradient in lethality was applied to the odds of each outcome. Two independent studies, half a century apart, measured it:
 
 | Study | Medium vs small | Large vs small |
 |---|---|---|
@@ -371,31 +473,41 @@ No clinical study breaks limb outcomes down by handgun calibre. The only study f
 | Braga & Cook 2018, Boston (odds of death; wound location shown to be independent of calibre) | 2.25× | 4.54× |
 | **Average used** | **2.36×** | **4.34×** (1.84× medium) |
 
-Worked through for the small calibres: 25% is odds of 0.33; 0.33 ÷ 2.36 = 0.14, which is 12%. For the heavy pistol: 0.33 × 1.84 = 0.61, which is 38%. This assumes that what makes a calibre more lethal (more energy and a bigger wound track) also makes it break more bone. That is plausible but untested, and it is the weakest step in the table. As a cross-check, the heavy pistol's 38% sits close to the Nigerian handgun figure (36%) and the .22's 12% well below Berg's 22%.
+Worked through for the small calibres: 25% is odds of 0.33; 0.33 ÷ 2.36 = 0.14, which is 12%. For the heavy pistol: 0.33 × 1.84 = 0.61, which is 38%. The lethal figures are scaled the same way and rounded. This assumes that what makes a calibre more lethal (more energy and a bigger wound track) also makes it break more bone. That is plausible but untested, and it is the weakest step in the table. As a cross-check, the heavy pistol's 38% sits close to the Nigerian handgun figure (36%) and the .22's 12% well below Berg's 22%.
 
-**Full-power rifle (75% / 17%).** The Nigerian series found fractures in 91% of rifle wounds to the limbs. It counted only about twenty rifle wounds, and only patients who reached hospital; the three-quarters correction gives 68%, and full-power rounds sit at the top of the rifle range, so 75%. For Major Wounds, the closest measured figure is the Civil War's 17% amputation rate, from soft lead balls of similar energy; Vietnam's 8.3% rate of major amputation among major limb injuries, with helicopter evacuation and vascular surgery, is a floor.
+**Full-power rifle (useless 75%; lethal arm 4%, leg 8%).** The Nigerian series found fractures in 91% of rifle wounds to the limbs. It counted only about twenty rifle wounds, and only patients who reached hospital; the three-quarters correction gives 68%, and full-power rounds sit at the top of the rifle range, so 75%. For lethality, Korea's limb deaths per bullet hit with evacuation were 0.9% (arm) and 1.6% (leg); without a tourniquet or surgery the figure is several times higher (limbs were the source of 13.5% of fatal bleeding in combat deaths of 2001–11), so three to five times the Korean figure is used.
 
-**Intermediate rifle (65% / 12%).** Lighter rounds at around 1,800 joules rather than 3,300, and Fackler's work shows that a 5.56mm bullet often travels 12 cm or more before it yaws, so it can pass through a thin limb leaving a wound little worse than a pistol's. Both figures are placed between the service pistol and the full-power rifle, close to the corrected Nigerian rifle figure. This is an estimate, not a measurement.
+**Intermediate rifle (useless 65%; lethal arm 3%, leg 6%).** Lighter rounds at around 1,800 joules rather than 3,300, and Fackler's work shows that a 5.56mm bullet often travels 12 cm or more before it yaws, so it can pass through a thin limb leaving a wound little worse than a pistol's. The figures are placed between the service pistol and the full-power rifle, close to the corrected Nigerian rifle figure. This is an estimate, not a measurement.
 
-**Musket or Minié rifle (75% / 17%).** The Major figure is the Civil War's own: 29,980 amputations from 174,206 gunshot wounds of the limbs. The fracture rate was not tabulated in a form found for this supplement, so the useless figure follows the full-power rifle.
+**Musket or Minié rifle (useless 75%; lethal arm 4%, leg 10%).** Union surgeons amputated in 29,980 of 174,206 gunshot wounds of the limbs (17%), a measure of how many limbs were shattered. The fracture rate was not tabulated in a form found for this supplement, so the useless figure follows the full-power rifle. The leg is set higher than the rifle's because shattered femurs killed often without modern surgery.
 
-**Shotguns (70% / 25%; 25% / 5%; 3% / 0%).** Under 5 m, the charge strikes as a single mass. The Nigerian series found fractures in 72% of shotgun wounds at all ranges, 54% after the three-quarters correction; close range is worse than average, so 70%, with Major Wounds above the rifle's at 25%: an estimate, since no amputation rate was found. At 5–12 m (Sherman and Parrish Type II), pellets penetrate the deep fascia and the row is treated like a service pistol. Beyond 12 m (Type I), pellets rarely pass the fascia, so damage to bone, nerve or artery is rare; 3% is an estimate.
+**Shotguns (useless 80%, 25%, 3%; lethal up to 10% / 20%, 1% / 2%, 0%).** Under 5 m, the charge strikes as a single mass and destroys tissue over a wide area. The Nigerian series found fractures in 72% of shotgun wounds at all ranges, 54% after the three-quarters correction; close range is worse than average, so 80%, with lethality double the rifle's: an estimate, since no amputation or death rate was found. At 5–12 m (Sherman and Parrish Type II), pellets penetrate the deep fascia and the row is treated like a service pistol. Beyond 12 m (Type I), pellets rarely pass the fascia, so damage to bone, nerve or artery is rare; 3% is an estimate.
 
-### Turning targets into d100 values
+### The .22 against the arm
 
-The Limb roll is made only on a Serious or Major Wound, so each value is the target divided by the chance of a Serious Wound or worse with that weapon (the average of arm and leg). A service pistol (1d8+2) reaches a Serious Wound on 81% of limb hits, so 25% ÷ 0.81 = 31 and 5% ÷ 0.81 = 6. Rifles always reach a Serious Wound, so their values equal their targets. The calculator reproduces every figure: `python3 lethality.py --limb 6,31 1d8+2`.
+A .22 hit to the arm should rarely disable and almost never kill. The core limb rules cannot deliver that with any dice that make a .22 realistically dangerous to the head: with 1d8, a .22 hit to an average arm (4 Hit Points) would be a Major Wound, severing the arm and killing without treatment, 12.5% of the time, and would leave the arm useless 58% of the time.
+
+Under Rules 3 and 4, a .22 (1d10−2) shatters an ordinary adult's arm **10%** of the time and kills through the arm **0.6%** of the time, only when a Critical shatters it and the victim then loses the roll against Bleed. Against a trained soldier or anyone with an arm of 5 Hit Points or more, a .22 cannot shatter the arm at all, because 1d10−2 never reaches 10. It never shatters a leg. Five separate lines of evidence support figures this low.
+
+1. **Arterial injury.** Pooled civilian series, mostly 9mm and .38 rounds, find arterial injury in 6.6% of admitted limb wounds, about 5% per hit. Under the core limb rules a .22 would kill through the arm more often than handguns of all calibres even damage an artery. A round with roughly a quarter to a third of a 9mm's energy (about 100–150 J against 450–500 J) should sit well below that rate, as 0.6% does.
+2. **Fracture.** Among 6,987 US patients admitted with isolated limb gunshot wounds, mostly from handguns of every calibre, 22% had a fracture (Berg). A .22 cannot plausibly break bone or cut nerves more often than the handgun average. The core limb rules' 58% is far above it; Rule 3's 10% is below it.
+3. **The calibre gradient.** Two studies half a century apart, in different cities (Zimring, Chicago 1970; Braga and Cook, Boston 2010–14), found the odds of death from small calibres about 2.4 times lower than from medium calibres. Applied to the service-pistol limb figures, which rest on more than 8,000 patients, it gives about 12% useless and under 1% fatal.
+4. **Measured deaths.** Zimring estimated 170 single .22 wounds to the shoulder, arm or leg in his Chicago series: none was fatal. Across all small calibres, about 1.4 deaths in 293 single limb wounds.
+5. **Incapacitation.** In documented cases of victims who stayed able to act after a bullet entered the brain, more than 70% involved .22 or 6.35mm rounds (Karger). A round that often fails to stop a person through the brain should rarely disable one through the arm.
+
+The mechanism matters as much as the numbers. Under the core limb rules, a 1d8 .22 reaches an arm's 4 Hit Points on 62.5% of hits, and the victim then usually loses the Endurance roll that decides whether the arm is useless. Under Rule 3 there is no such roll: only damage of twice the arm's Hit Points breaks it, and only a Critical that breaks it can bleed.
 
 ### A check on the head and torso figures
 
-Zimring's Chicago data also give deaths per single wound to the head and chest by calibre, with 1970 hospital care. One Angry Shot's figures should come out at or above them, since a Major Wound counts deaths without treatment.
+Zimring's Chicago data also give deaths per single wound to the head and chest by calibre, with 1970 hospital care. The A2 figures, weighted by hit location (head 2 in 20, chest 3 in 20), should come out at or above them, since they count deaths without treatment.
 
-| Calibre | Zimring: head and chest | One Angry Shot: head and chest |
+| Calibre | Zimring: head and chest (Table 7 estimate to Table 6 upper bound) | A2: head and chest |
 |---|---|---|
-| .22 | 16% | 19% |
-| .38 | 55% | 45% |
-| Larger than .38 | 63% | 57% |
+| Small calibres (.22, .25, .32 pooled) | 26–49% | 27% |
+| .38 | 55–76% | 45% |
+| Larger than .38 | 63–83% | 59% |
 
-The service and heavy pistols come out slightly below Zimring. The small-calibre row was refitted to these data (A10).
+The small calibres sit inside Zimring's range. The service and heavy pistols sit slightly below it; Zimring reports head and chest as one region, and his figures include contact-range wounds, so the gap is within the uncertainty of the comparison.
 
 ### How the literature was searched
 
@@ -410,49 +522,48 @@ Searches ran in December 2026 through Europe PMC, which indexes all of PubMed/ME
 
 Every result was screened by title and abstract. Studies were kept if they reported a rate of fracture, nerve, vascular injury, amputation or death for limb gunshot wounds, or a lethality gradient by calibre. Case reports, animal-welfare and forensic-identification studies were excluded. Several figures come from abstracts only, because the full text was paywalled: the Nigerian series, Dicpinigaitis' pooled rates and the Vietnam amputation rate.
 
-### What changed
-
-The first edition of this supplement fitted the dice to torso and head wounds only and left limbs on the core rules. That made limb wounds from pistols far too severe: a service pistol left a limb useless 53% of the time and made a Major Wound of 25% of limb hits, against evidence of about 25% and 5%. Rule 5 is the correction. Its first published values were then lowered after a wider search turned up the outpatient and Zimring evidence above.
-
-## A12 · How this compares with other tables
+## A13 · How this compares with other tables
 
 The measure here is the chance that **one hit in a random location** kills an average human. The real-world benchmark is Korea: 13.5% per bullet hit as recorded, about 20% corrected.
 
 | Weapon | *Mythras Imperative* core | One Angry Shot | *Call of Cthulhu* 7e |
 |---|---|---|---|
-| Service pistol | 1d6: 0% | 1d8+2: 16% | 1d10: 0% |
-| Heavy pistol | 1d6: 0% | 1d10+3: 22% | 1d10+2: 20% |
-| Full-power rifle | 2d6: 2% | 1d12+4: 28% | 2d6+4: 58% |
-| Shotgun, close | 3d6: 14% | 3d10: 36% | 4d6: 84% |
-| Light crossbow | 1d8 (*Classic Fantasy*): 0% | 1d8+2: 13% | 1d8+2: 0% |
-| Longbow, +1d4 DM | 1d8 + DM: 2% | 1d8+2 + DM: 22% | 1d6 + ½DB: 0% |
+| Service pistol | 1d6: 0% | 1d12−1: 16% | 1d10: 0% |
+| Heavy pistol | 1d6: 0% | 1d12: 19% | 1d10+2: 20% |
+| Full-power rifle | 2d6: 2% | 2d12: 34% | 2d6+4: 58% |
+| Shotgun, close | 3d6: 14% | 2d12: 36% | 4d6: 84% |
+| Light crossbow | 1d8 (*Classic Fantasy*): 0% | 1d8+2: 20% | 1d8+2: 0% |
+| Longbow, +1d4 DM | 1d8 + DM: 2% | 1d8+2 + DM: 31% | 1d6 + ½DB: 0% |
 
-*Call of Cthulhu* has no hit locations, so a rifle is equally deadly wherever it hits. Its 84% for a close-range shotgun is right for torso hits but too high for a random one; its pistols are too weak. The Design Mechanism's own firearms supplement for *Mythras* takes a different approach: as its designers describe it, guns there are meant to wound rather than to kill outright, which suits cinematic action. One Angry Shot is the alternative for games where guns should be feared.
+*Call of Cthulhu*'s core rules have no hit locations (the 7th edition *Keeper Rulebook* offers an optional hit location chart, p. 127), so under the core rules compared here a rifle is equally deadly wherever it hits. Its 84% for a close-range shotgun is right for torso hits but too high for a random one; its pistols are too weak. The Design Mechanism's own firearms supplement for *Mythras* takes a different approach: as its designers describe it, guns there are meant to wound rather than to kill outright, which suits cinematic action. One Angry Shot is the alternative for games where guns should be feared.
 
-## A13 · The calculator
+## A14 · The calculator
 
 Every percentage in this supplement was produced by a short Python script that computes exact probabilities — no simulation. [Download lethality.py](https://fourth-wall-gaming.github.io/supplements/lethal-force/lethality.py) and try your own weapons:
 
 ```
-python3 lethality.py 1d8+2 2d4+4
-python3 lethality.py --mode missile --ap 6 "1d8+2+1d4"
+python3 lethality.py --grade easy 1d12-1
+python3 lethality.py --grade easy --attack 70 --endurance 65 --hp 6,8,7,5,6 2d12
+python3 lethality.py --grade easy --ap 7 1d12
+python3 lethality.py --mode missile --attack 60 --endurance 65 --hp 6,8,7,5,6 "1d8+2+1d4"
 python3 lethality.py --mode raw --hp 6,8,7,5,6 2d6
-python3 lethality.py --limb 6,31 1d8+2
 ```
 
-## A14 · Where the evidence is weak
+## A15 · Where the evidence is weak
 
 - No primary lethality data was found for crossbows, slings or sword cuts; those rows are estimates.
-- Rule 4 is a design judgment, not a fitted result.
+- Rule 5's armour values are design judgments set against the damage scale, not fitted results.
 - Bill's arrow series is small (21 abdominal and 15 chest cases).
-- No clinical data gives limb outcomes by handgun calibre; the small and heavy pistol limb figures borrow the lethality gradient measured by Zimring and by Braga and Cook (A11). The rifle and shotgun limb figures rest on one small series and on Civil War amputation counts, and the intermediate rifle's are an estimate.
-- The limb figures come from patients who reached hospital. A11 corrects for that with a single factor of three-quarters, from two small studies.
-- The small-calibre pistol rests on Zimring's 1970 Chicago series, whose per-region cells are small (A10).
-- Rule 5 covers firearms only. Bows and crossbows keep the core limb rules; no data on limb outcomes from arrows was found beyond Bill's low death rate.
-- The 50% Endurance assumption is a simplification; a tough victim against a poor shot does better, and the rules handle that naturally. A9 lists the other open design questions.
+- No clinical data gives limb outcomes by handgun calibre; the small and heavy pistol limb figures borrow the lethality gradient measured by Zimring and by Braga and Cook (A12). The rifle and shotgun limb figures rest on one small series and on Civil War amputation counts, and the intermediate rifle's are an estimate.
+- The limb figures come from patients who reached hospital. A12 corrects for that with a single factor of three-quarters, from two small studies.
+- The heavy-rifle (.50) row rests on reasoned estimates; no clinical series was found.
+- The Endurance grades are calibration: each was chosen with the weapon's damage to fit the evidence for one kind of victim (A11), and other victims depart from it in the ways A11 lists.
+- Rules 3 and 4 cover firearms only. Bows and crossbows keep the core limb rules; no data on limb outcomes from arrows was found beyond Bill's low death rate.
+- The 1d6 Combat Rounds of a delayed abdominal wound compress a delay that Karger describes in minutes.
+- Every head and torso disablement figure in A2 is a reasoned estimate from Karger's classification; no rates of incapacitation by location have been published. A10 lists the open design questions.
 - Most civilian figures come from US trauma centres with modern surgery. One Angry Shot's "kill" means a Major Wound — death *without prompt treatment* — so it describes what a wound does, not what a hospital can undo.
 
-## A15 · Sources
+## A16 · Sources
 
 <div class="sources">
 
@@ -496,6 +607,17 @@ python3 lethality.py --limb 6,31 1d8+2
 - [Fragmentation characteristics of long bones resulting from impact of different ammunition sizes](https://europepmc.org/article/MED/40781910) (2025; 9mm vs 5.56mm in deer tibiae)
 - Stansbury et al. 2008, [Amputations in US military personnel in the current conflicts in Afghanistan and Iraq](https://apps.dtic.mil/sti/pdfs/ADA627628.pdf), *J Orthop Trauma* (Vietnam major amputation rate 8.3%)
 - US National Library of Medicine, [Life and Limb: Maimed Men](https://www.nlm.nih.gov/exhibition/lifeandlimb/maimedmen.html) and the [*Medical and Surgical History of the War of the Rebellion*](https://collections.nlm.nih.gov/ocr/nlm:nlmuid-14121350RX6-mvpart) (Civil War limb wounds and amputations)
+
+**Head, chest and incapacitation**
+- Lee et al. 1991, [Incidence rates of firearm injuries in Galveston, Texas](https://doi.org/10.1093/oxfordjournals.aje.a116123), *Am J Epidemiol* 134:511
+- Beaman et al. 2000, [Lethality of firearm-related injuries in the United States population](https://doi.org/10.1016/s0196-0644(00)70077-1), *Ann Emerg Med* 35:258
+- Aldrich et al. 1992, [Predictors of mortality in severely head-injured patients with civilian gunshot wounds](https://doi.org/10.1016/0090-3019(92)90109-z), *Surg Neurol*
+- Kirkpatrick & Di Maio 1978, [Civilian gunshot wounds of the brain](https://doi.org/10.3171/jns.1978.49.2.0185), *J Neurosurg* 49:185
+- Suddaby et al. 1987, [The management of .22 caliber gunshot wounds of the brain](https://doi.org/10.1017/s0317167100026597), *Can J Neurol Sci*
+- Naughton et al. 1989, [Demography of penetrating cardiac trauma](https://doi.org/10.1097/00000658-198906000-00004), *Ann Surg* 209:676
+- Oparah & Mandal 1978, [Penetrating gunshot wounds of the chest in civilian practice](https://doi.org/10.1002/bjs.1800650113), *Br J Surg*
+- Dawidson et al. 1976, [Gunshot wounds of the abdomen: a review of 277 cases](https://doi.org/10.1001/archsurg.1976.01360260030006), *Arch Surg*
+- Karger 1995, [Penetrating gunshots to the head and lack of immediate incapacitation, I](https://doi.org/10.1007/bf01369905) and [II](https://doi.org/10.1007/bf01844822), *Int J Legal Med*; Karger & Brinkmann 1997, [Multiple gunshot suicides: potential for physical activity](https://doi.org/10.1007/s004140050065), *Int J Legal Med*
 
 **Black powder, arrows and armour**
 - [Treatment of War Wounds: A Historical Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC2706344/) (Civil War chest and abdominal mortality)
