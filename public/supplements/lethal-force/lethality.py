@@ -6,22 +6,31 @@ Rules As Written and under the One Angry Shot rules.
 
     python3 lethality.py 1d8+2 2d4+4 "1d8+2+1d4"
     python3 lethality.py --mode missile --hp 6,8,7,5,6 --ap 6 "1d8+2+1d4"
-    python3 lethality.py --limb 6,37 1d8+2
+    python3 lethality.py --gunshot 69/91,56/32,33/13,1/25,3/29 1d8+3
+    python3 lethality.py --gunshot 64/100,51/32,30/10,1/16,2/19 --aimed head 1d8+1
+    python3 lethality.py --mode missile --attack 60 --endurance 50 1d8+2
 
-Modes:
+Modes (ignored with --gunshot):
   raw      Rules As Written: only a Major Wound (location at -HP) kills.
-  firearm  Penetrating Wound + Brain Shot rules.
-  missile  Penetrating Wound rule only (arrows, bolts, thrusts).
+  firearm  first-edition firearm rules (Penetrating Wound + Brain Shot).
+  missile  Arrows and Bolts rule (arrows, bolts, optionally thrusts).
 
 "Kill" means a Major Wound to head, chest or abdomen: death without prompt
 treatment.  The victim is assumed to lose the opposed Endurance roll with
 probability --lose (default 0.5).
 
-Limb figures are per hit to an arm or leg (the two weighted equally).  With
---limb MAJOR,USELESS they follow the Limb Wounds rule: a Serious-or-worse limb
-wound becomes Major on d100 <= MAJOR and leaves the limb useless on d100 <=
-USELESS.  Without it they follow the core rules (Major at -HP, otherwise a
-Serious wound disables the limb when the victim loses the Endurance roll).
+Limb figures are per hit to an arm or leg (the two weighted equally), under
+the core rules (Major at -HP, otherwise a Serious wound disables the limb when
+the victim loses the Endurance roll).
+
+--gunshot applies the Gunshot Wounds rule instead.  Give the weapon's
+Lethal/Disabled values for head, chest, abdomen, arm and leg; the output is
+the per-hit chance of each outcome at each location.  --aimed LOCATION
+applies the Aimed Shots rule to that location.
+
+--attack A --endurance E replace --lose with the exact chance that a victim
+with Endurance E loses the opposed roll against a successful attack roll by a
+shooter or archer with skill A (Mythras Imperative opposed-roll rules).
 """
 import argparse
 
@@ -53,7 +62,49 @@ def at_least(dist, t):
     return sum(p for s, p in dist.items() if s >= t)
 
 
-def analyse(expr, hp, ap=0, mode="firearm", lose=0.5, limb=None):
+def gunshot(expr, hp, ap, table, aimed=None):
+    """Per-hit lethal and disabled chances under the Gunshot Wounds rule."""
+    dist = {}
+    for s, p in dice(expr).items():
+        dist[max(0, s - ap)] = dist.get(max(0, s - ap), 0) + p
+    out = {}
+    for loc, h, cell in zip(("head", "chest", "abdomen", "arm", "leg"), hp, table.split(",")):
+        lethal, disabled = (int(x) for x in cell.split("/"))
+        serious = at_least(dist, h)
+        if loc == aimed:  # Rule 2: roll twice, the lower result applies
+            lethal = 100 - (100 - lethal) ** 2 / 100
+            disabled = 100 - (100 - disabled) ** 2 / 100
+        out[loc] = (serious * lethal, serious * disabled)
+    return out
+
+
+def level(roll, skill):
+    """3 critical, 2 success, 1 failure, 0 fumble."""
+    crit = max(1, -(-skill // 10))
+    if roll == 100 or (roll == 99 and skill < 100):
+        return 0
+    if roll <= crit:
+        return 3
+    if roll <= 5:
+        return 2
+    if roll >= 96:
+        return 1
+    return 2 if roll <= skill else 1
+
+
+def p_lose(attack, endurance):
+    """Chance the victim loses an opposed Endurance roll against a successful attack roll."""
+    hits = [r for r in range(1, 101) if level(r, attack) >= 2]
+    lost = 0
+    for ra in hits:
+        la = level(ra, attack)
+        for re in range(1, 101):
+            le = level(re, endurance)
+            lost += le < la or (le == la and re < ra)
+    return lost / (len(hits) * 100)
+
+
+def analyse(expr, hp, ap=0, mode="firearm", lose=0.5):
     head, chest, abdomen, arm, leg = hp
     dist = {}
     for s, p in dice(expr).items():
@@ -75,10 +126,7 @@ def analyse(expr, hp, ap=0, mode="firearm", lose=0.5, limb=None):
     }
     serious = (at_least(dist, arm) + at_least(dist, leg)) / 2
     major = (at_least(dist, 2 * arm) + at_least(dist, 2 * leg)) / 2
-    if limb:
-        limb_major, limb_useless = serious * limb[0] / 100, serious * limb[1] / 100
-    else:
-        limb_major, limb_useless = major, major + (serious - major) * lose
+    limb_major, limb_useless = major, major + (serious - major) * lose
     return {
         "head kill": k["head"],
         "torso kill": (k["chest"] + k["abdomen"]) / 2,
@@ -96,12 +144,20 @@ def main():
     ap.add_argument("--hp", default="5,7,6,4,5", help="head,chest,abdomen,arm,leg (default: CON+SIZ 21-25)")
     ap.add_argument("--ap", type=int, default=0, help="armour points")
     ap.add_argument("--lose", type=float, default=0.5, help="P(victim loses opposed Endurance)")
-    ap.add_argument("--limb", help="MAJOR,USELESS d100 values from the Limb column")
+    ap.add_argument("--gunshot", help="L/D,L/D,L/D,L/D,L/D for head,chest,abdomen,arm,leg")
+    ap.add_argument("--aimed", choices=["head", "chest", "abdomen", "arm", "leg"])
+    ap.add_argument("--attack", type=int, help="attacker's skill (with --endurance)")
+    ap.add_argument("--endurance", type=int, help="victim's Endurance (with --attack)")
     a = ap.parse_args()
     hp = tuple(int(x) for x in a.hp.split(","))
+    if a.attack and a.endurance:
+        a.lose = p_lose(a.attack, a.endurance)
+        print(f"victim loses the opposed roll {a.lose:.0%} of the time")
     for expr in a.dice:
-        limb = tuple(int(x) for x in a.limb.split(",")) if a.limb else None
-        r = analyse(expr, hp, a.ap, a.mode, a.lose, limb)
+        if a.gunshot:
+            print(f"{expr:12} " + "  ".join(f"{k} {l:.1f}/{d:.1f}" for k, (l, d) in gunshot(expr, hp, a.ap, a.gunshot, a.aimed).items()) + "   (lethal/disabled % per hit)")
+            continue
+        r = analyse(expr, hp, a.ap, a.mode, a.lose)
         print(f"{expr:12} " + "  ".join(f"{k} {v:.0%}" if k != "mean damage" else f"{k} {v:.1f}" for k, v in r.items()))
 
 
