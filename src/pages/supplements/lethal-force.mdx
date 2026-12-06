@@ -53,7 +53,7 @@ Use your existing range, rate-of-fire and ammunition values; this table changes 
 
 | Weapon | Damage | Limb | Head kill | Torso kill | Limb lost / Major | Notes |
 |---|---|---|---|---|---|---|
-| Small-calibre pistol (.22, .25, .32) | **1d8** | **04/21** | 50% | 16% | 12% / 2% | Concealable; the assassin's pocket gun |
+| Small-calibre pistol (.22, .25, .32) | **1d8−1** | **05/27** | 38% | 9% | 12% / 2% | Concealable; the assassin's pocket gun |
 | Service pistol (9mm, .38, .380) | **1d8+2** | **06/31** | 75% | 28% | 25% / 5% | |
 | Heavy pistol (.45, .40, .357, .44) | **1d10+3** | **09/40** | 90% | 43% | 38% / 9% | |
 | Intermediate rifle (5.56mm, 7.62×39) | **2d4+4** | **12/65** | 100% | 50% | 65% / 12% | Assault rifles and carbines |
@@ -272,7 +272,7 @@ These are known soft spots, and playtest reports on them are welcome.
 
 | Weapon | Torso target | Source |
 |---|---|---|
-| Small-calibre pistol | ~16% | Braga & Cook gradient from the medium-calibre figure |
+| Small-calibre pistol | 9–17% | Zimring 1972, per single-wound .22 attack (see *Small-calibre pistols*, below) |
 | Service pistol | ~30% | Civilian in-hospital mortality plus scene deaths |
 | Heavy pistol | ~46% | Braga & Cook gradient |
 | Intermediate rifle | ~50% | Korea bullets (33–35% per hit), corrected for missing records |
@@ -288,11 +288,17 @@ These are known soft spots, and playtest reports on them are welcome.
 
 **The fix.** Rules 1–3 decouple torso and head lethality from the dice, and Rule 5 sets limb outcomes directly from the evidence, so the dice only have to fit the torso. A9 explains each rule in full, and A11 shows the limb calibration.
 
+### Small-calibre pistols
+
+The calibration target for small-calibre pistols (.22 LR, .25 ACP, .32 ACP) is Zimring's analysis of 1,115 police-reported shootings in Chicago, March to July 1970, the only source found that reports case fatality per single-wound attack by calibre and wound region. For .22 attacks the estimated case fatality was 16% for wounds of the head and chest (n = 69), 17% for the abdomen, back and neck (n = 52), 0% for the limbs (n = 170) and 7% overall (n = 291); .25 and .32 attacks gave 10% overall. These rates include deaths after hospital treatment and attacks producing only superficial wounds. Zimring's known-calibre subset, which omits nonfatal attacks of unknown calibre, gives an upper bound of 36% for the head and chest. Braga and Cook independently found odds of death 2.25 times higher for medium calibres and 4.54 times higher for large calibres than for small calibres (Boston, 2010–2014, adjusted for wound number and location); Zimring's data give 2.46 and 4.14. No clinical study reports limb outcomes by calibre.
+
+Damage of 1d8−1 (range 0–7, mean 3.5) was selected by exact enumeration of candidate expressions under Rules 1 and 2 against Zimring's single-wound rates, for an average human (head 5, chest 7, abdomen 6, arm 4, leg 5 HP) with the victim losing the opposed Endurance roll at p = 0.5. Results: head 38%, chest 6%, abdomen 12%, head and chest combined (weighted by hit location) 19%, any single hit 6.6%; for CON+SIZ 26–30, head 25% and torso 3%. The previous value, 1d8, gave 28% for the head and chest against the observed 16%. Expressions that fit more closely (1d8 or 2d3+1 without Rule 2) require exempting small calibres from Brain Shot and were rejected to keep the rule set uniform. Limb outcomes follow Rule 5: per-hit targets of 12% useless and 2% Major Wound are the service-pistol targets (25%, 5%) with odds divided by 2.36, the mean of the two calibre gradients; with P(Serious or worse) = 0.4375 for 1d8−1 the Limb values are 05/27. Armour of 2 AP or more reduces torso lethality to 0%. Zimring's per-region rates rest on small cells and on his redistribution of unknown-calibre nonfatal attacks, and they describe treated victims, so the untreated Major Wound rate should be equal or higher; the abdominal (12% against 17%) and overall (6.6% against 7%) figures place 1d8−1 at the lower end of the defensible range.
+
 **Results against targets** (unarmoured average human; the second figure in each pair is for a fit soldier, CON+SIZ 26–30):
 
 | Weapon | Damage | Torso target | Torso kill | Head kill | Limb lost | Limb Major |
 |---|---|---|---|---|---|---|
-| Small-calibre pistol | 1d8 | 16% | 16% / 9% | 50% / 38% | 12% / 9% | 2% / 2% |
+| Small-calibre pistol | 1d8−1 | 9–17% | 9% / 3% | 38% / 25% | 12% / 8% | 2% / 2% |
 | Service pistol | 1d8+2 | 30% | 28% / 22% | 75% / 62% | 25% / 21% | 5% / 4% |
 | Heavy pistol | 1d10+3 | 46% | 43% / 33% | 90% / 80% | 38% / 34% | 9% / 8% |
 | Intermediate rifle | 2d4+4 | 50% | 50% / 44% | 100% / 100% | 65% / 65% | 12% / 12% |
@@ -385,11 +391,11 @@ Zimring's Chicago data also give deaths per single wound to the head and chest b
 
 | Calibre | Zimring: head and chest | One Angry Shot: head and chest |
 |---|---|---|
-| .22 | 16% | 28% |
+| .22 | 16% | 19% |
 | .38 | 55% | 45% |
 | Larger than .38 | 63% | 57% |
 
-The service and heavy pistols come out slightly below Zimring, the small-calibre pistol well above. The small-calibre head kill (50%) is the likeliest culprit, and is listed in A14.
+The service and heavy pistols come out slightly below Zimring. The small-calibre row was refitted to these data (A10).
 
 ### How the literature was searched
 
@@ -441,7 +447,7 @@ python3 lethality.py --limb 6,31 1d8+2
 - Bill's arrow series is small (21 abdominal and 15 chest cases).
 - No clinical data gives limb outcomes by handgun calibre; the small and heavy pistol limb figures borrow the lethality gradient measured by Zimring and by Braga and Cook (A11). The rifle and shotgun limb figures rest on one small series and on Civil War amputation counts, and the intermediate rifle's are an estimate.
 - The limb figures come from patients who reached hospital. A11 corrects for that with a single factor of three-quarters, from two small studies.
-- The small-calibre pistol's head and chest lethality runs well above Zimring's Chicago figure for .22 wounds (A11); its 50% head kill may be too high.
+- The small-calibre pistol rests on Zimring's 1970 Chicago series, whose per-region cells are small (A10).
 - Rule 5 covers firearms only. Bows and crossbows keep the core limb rules; no data on limb outcomes from arrows was found beyond Bill's low death rate.
 - The 50% Endurance assumption is a simplification; a tough victim against a poor shot does better, and the rules handle that naturally. A9 lists the other open design questions.
 - Most civilian figures come from US trauma centres with modern surgery. One Angry Shot's "kill" means a Major Wound — death *without prompt treatment* — so it describes what a wound does, not what a hospital can undo.
