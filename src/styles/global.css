@@ -183,6 +183,7 @@ pre code { background: none; padding: 0; }
 .prose .epigraph p { margin: 0 0 0.3rem; }
 .prose .epigraph cite { font-style: normal; font-size: 0.9rem; font-variant: small-caps; letter-spacing: 0.04em; color: var(--text-dim); }
 .print-cover { display: none; }
+.print-only { display: none; }
 
 @media print {
   @page {
@@ -254,5 +255,13 @@ pre code { background: none; padding: 0; }
   .prose tr { break-inside: avoid; }
   .prose thead { display: table-header-group; }
   .prose .sources li { break-inside: avoid; }
+  .print-only { display: block; }
+  .prose .toc { margin-top: 8mm; }
+  .prose .toc h2 { margin-top: 0; }
+  .prose .toc ul { list-style: none; padding: 0; margin: 0 0 3mm; }
+  .prose .toc li { display: flex; align-items: baseline; gap: 2mm; margin: 0; padding: 0.6mm 0; color: var(--text); font-size: 9.5pt; }
+  .prose .toc li span:first-child { flex: 1; display: flex; align-items: baseline; }
+  .prose .toc li span:first-child::after { content: ""; flex: 1; border-bottom: 0.5pt dotted var(--rule-strong); margin-left: 2mm; transform: translateY(-1mm); }
+  .prose .toc .toc-part { margin: 3mm 0 1mm; font-variant: small-caps; letter-spacing: 0.04em; color: var(--ruby); text-align: left; }
   .prose .sources a::after { content: " <" attr(href) ">"; font-size: 7.5pt; color: var(--text-dim); word-break: break-all; }
 }
