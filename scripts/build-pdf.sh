@@ -1,6 +1,6 @@
 #!/bin/sh
 # Render a page of the built site to PDF with headless Chrome.
-# Usage: scripts/build-pdf.sh supplements/lethal-force public/supplements/lethal-force/lethal-force.pdf
+# Usage: scripts/build-pdf.sh supplements/one-angry-shot public/supplements/one-angry-shot/one-angry-shot.pdf
 set -e
 page="$1"; out="$2"; port=4329
 chrome="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
